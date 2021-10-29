@@ -1,1 +1,10 @@
+#Description
+The tardis game is a game with a linear story. It takes you through multiple locations while playing with perspectives and.
+
+
+
+#TI-Representation
+During the game you have to solve a few TI related puzles that utilize logic gates and PID controllers. Outside of the game itself a physical clone of the players head is created. It turns and looks in the same direction the player looks. This is done using a MQTT connection, an esp32, 2 servos and a stepper motor. 
+
+
 # ToDo
