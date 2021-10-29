@@ -4,3 +4,24 @@ We wanted to visualize some of the majors of HBO-ICT using Virtual Reality. To m
  - [Tardis](https://github.com/HU-ICT-LAB/WebVR-Demo/wiki/Tardis)
  - [Boxing](https://github.com/HU-ICT-LAB/WebVR-Demo/wiki/Boxing)
  - [World Builder](https://github.com/HU-ICT-LAB/WebVR-Demo/wiki/World-Builder)
+
+
+# File Structure
+```
+WebVR-Demo:
+- assets
+- scripts
+- ai-game
+    - assets
+    - scripts
+    - index.html
+- world-builder
+    - assets
+    - scripts
+    - index.html
+- tardis-world
+    - assets
+    - scripts
+    - index.html
+- index.html
+```
