@@ -7,24 +7,13 @@ The tardis game is a game with a linear story. It takes you through multiple loc
 During the game you have to solve a few TI related puzles that utilize logic gates and PID controllers. Outside of the game itself a physical clone of the players head is created. It turns and looks in the same direction the player looks. This is done using a MQTT connection, an esp32, 2 servos and a stepper motor. 
 
 
-# ToDo
 
-# Description
- The tardis game is an experience. 
-
-
-# Deployment
-To run the tardis game you need to clone 
 
 # Known bugs en beperkingen
 ( Speaks for it self)
 
 # Specific things (Inleiding, context, decharge en bronnen (APA)) <- Need new title
 For this game we did a lot of specific things that we will explain further in this part of the wiki.
-
-## Perlin Noise
-
-## Terrain generation
 
 
 # Movement
@@ -57,6 +46,21 @@ Another method we implemented is a bit nauseating but makes you lose track of sp
 Every tick we calculate the difference of the current player position versus the last player position. This difference is than added onto the position of the camera rig that contains the camera in VR. Without any further calculations the player speed is now doubled.
 
 The difference we calculate can also be multiplied by our multiplier. This multiplier can be negative 0 or positive and signed. When the multiplier is 0 it means the player speed is not affected. If the value is negative the player is slowed down, and if the value is below -1 the player movement is reversed. If the value is above 0 the speed is accelerated where with speed 1 the speed of the player is doubled
+
+# Infinite World
+To let the player lose sense of space we created a semi infinite world. The user can walk in any direction but wont be able to escape the forest. There are a few components that are needed to create this illusion:
+- Tree generator
+- Tree mover
+
+## Tree generator
+To create the forest we generate a square of trees. The location of these trees are based on the amount of trees spawned, each tree has the same distance between them on both the x and z axis.
+
+## Tree Mover
+As loading in too many objects will slow the program we came to a clever solution of getting an infinite forest. The player has a sort of rendering distance around him. If a tree is outside of this rendering distance we add the length of the rendering distance to the x or z position of the tree (depending on which side it is too far away) the tree then moves to the oposite side of the player and will end up inside the rendering field. This way the entire forest will move with the player as the player walks thru the world.
+
+To hide the moving of the trees we added a fog component to the scene. The fog is the same color as the background so when a tree spawns infront of the player the player wont notice. The tree just seems to be in the fog all along. 
+
+
 
 
 
