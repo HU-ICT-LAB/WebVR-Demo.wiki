@@ -1,5 +1,5 @@
 # Description
-In the Boxing Minigame you can fight an AI-bot which predicts your movements. The AI-bot won't fight back, but you can calculate how much punches you can hit within a minute. Eventually you get a score and your highscore will be presented in a Scoreboard.
+In the Boxing Minigame you can fight an AI-bot which predicts your movements. The AI-bot won't fight back, but you can calculate how much punches you can hit within a minute. Eventually you get a score and your highscore will be presented in a Scoreboard. This scoreboard is updated everytime someone is in the top 10.
 ![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/894191901610217522/903285532514217994/BoxGameSchets.png)
 
 # Deployment
