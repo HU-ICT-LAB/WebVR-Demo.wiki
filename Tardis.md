@@ -4,10 +4,7 @@ The tardis game is a game with a linear story. It takes you through multiple loc
 
 
 # TI-Representation
-During the game you have to solve a few TI related puzles that utilize logic gates and PID controllers. Outside of the game itself a physical clone of the players head is created. It turns and looks in the same direction the player looks. This is done using a MQTT connection, an esp32, 2 servos and a stepper motor. 
-
-
-
+During the game you have to solve a few TI related puzzles that utilize logic gates and PID controllers. These puzzles are controlled solved by using a Robot Arm. This robot arm is the URE3 of universal robotics. This robot arm is remotly controlled using the MQTT system. A esp8266 connects with the mqtt server and the robot. It then interprets the commands given my the MQTT server and then sends the right commands to the robot arm. 
 
 # Known bugs en beperkingen
 ( Speaks for it self)
