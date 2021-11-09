@@ -8,3 +8,20 @@ During the game you have to solve a few TI related puzles that utilize logic gat
 
 
 # ToDo
+
+# Description
+ The tardis game is an experience. 
+
+
+# Deployment
+To run the tardis game you need to clone 
+
+# Known bugs en beperkingen
+( Speaks for it self)
+
+# Specific things (Inleiding, context, decharge en bronnen (APA)) <- Need new title
+For this game we did a lot of specific things that we will explain further in this part of the wiki.
+
+## Perlin Noise
+
+## Terrain generation
