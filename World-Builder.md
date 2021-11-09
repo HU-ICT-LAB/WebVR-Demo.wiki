@@ -7,6 +7,10 @@
 # Known bugs en beperkingen
 ( Speaks for it self)
 
-# Inleiding, context, decharge en bronnen (APA)
-( What did we do? Sources with that)
+# Specific things (Inleiding, context, decharge en bronnen (APA)) <- Need new title
+For this game we did a lot of specific things that we will explain further in this part of the wiki.
+
+## Perlin Noise
+
+## Terrain generation
 
