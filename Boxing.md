@@ -2,8 +2,28 @@
 In the Boxing Minigame you can fight an AI-bot which predicts your movements. The AI-bot won't fight back, but you can calculate how much punches you can hit within a minute. Eventually you get a score and your highscore will be presented in a Scoreboard.
 ![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/894191901610217522/903285532514217994/BoxGameSchets.png)
 
+# Deployment
+Run the server.py:
+```sh
+   python server.py
+```
+Let the highscorepublisher.py run in the background
+```sh
+   cd WebVR-Demo\scripts
+   python highscorepublisher.py
+```
+Run the main file, index.html, in the html ide of chrome. Deze is te vinden in de scripts folder
+
+# Bugs
+- The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
+- The updatescore on the leaderboard seems to have some delay of working
+
+
 # Versions History
 ## Environment Sketch Project
+* **V4:** _8-11-21_ Score gets saved in txt file and leaderboard gets updated with mqtt client and python
+* **V3:** _4-11-21_ Interactions now adds score + Scoreboard material and placement changed
+* **V2:** _1-11-21_ VR Controllers interacts with the Bender model 
 * **V1:** _26-10-21_ Created a Boxing environment using [Danilo's Tutorial](https://www.youtube.com/playlist?list=PL8MkBHej75fJD-HveDzm4xKrciC5VfYuV) with a [simple robot Model](https://sketchfab.com/3d-models/bender-bending-rodriguez-fc8de4f5db924365bc0bc3b4ba757629).
 
 ## Commands & AI-Movement
