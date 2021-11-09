@@ -18,3 +18,13 @@ This function allows the user to subscribe to a specified topic wich will notify
 	<br>This function allows the user to add a callback function to a topic. If a message is received all callbacks linked to this topic will be executed.
 <br><br>
 The MQTT client uses a TLS connection because browsers do not allow to connect to a non-secure connection over a HTTPS connection. This is also why we use a public broker. It is possible to create a local broker that uses SSL/TLS. But it makes use of self-signed certificates and some browsers do not accept TLS/SSL WebSocket connections to servers that use self-signed certificates.
+
+# Player Clone
+
+For a nice visualization of the player in the game we created a digital clone. The clone is made out of two parts. A logger and a visualizer. The logger is a component in A-Frame that can be attached to the camera rig. It will then send the positions and rotations of the headset and controllers over MQTT to the ```hbo_ict_vr_game_player_stats``` topic. 
+
+These values are recieved by the visualiser. The visualiser is a simple A-Frame scene with 3 cubes. 2 cubes represent the controllers and one cube represents the headset. These cubes move in the scene just like the player moves in real life, the controllers and headset match the positions and rotations of the cubes.  
+
+
+
+
