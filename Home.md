@@ -27,4 +27,22 @@ WebVR-Demo:
 ```
 
 # Deployment 
-( HOW DO WE RUN THIS??>?>?>>?>?!!??!?!?!?1?!)
+To run our project there are two things you need:
+- active internet connection
+- connection to local area network
+- python
+
+step 1:
+Clone our project to your computer using git
+
+step 2:
+Find the local ip adress of your computer
+
+step 3:
+run ```python server.py``` from the main directory
+
+step 4:
+Navigate to ```https://<<local ip>>:8000/``` on your vr headset
+
+step 5:
+Enjoy
