@@ -3,7 +3,7 @@ In the Boxing Minigame you can fight an AI-bot which predicts your movements. Th
 ![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/894191901610217522/903285532514217994/BoxGameSchets.png)
 
 # AI-Representation
-During the game you will notice that Robot aka Bender is able to predict and dodge punches. This is complety done with AI algoritms, we will talk about this deeper in the Algoritm section.
+During the game you will notice that Robot aka Bender is able to predict and dodge punches. This is complety done with AI algoritms, we will talk about this deeper in the !Algoritm! section.
 
 # Deployment
 Run the server.py:
@@ -16,6 +16,18 @@ Let the highscorepublisher.py run in the background
    python highscorepublisher.py
 ```
 Run the main file, index.html, in the html ide of chrome. Deze is te vinden in de scripts folder
+
+# Environment
+## Scoreboard
+The scoreboard consists of 9 invidualy objects. 5 of them are blocks/boxes, which represents the construction itself, 1 is a unimportant decorative Circle, and the other 3 are text entities: score, timer, highscores. 
+* The score has no function within itself, but can be called up during a use of a hit component to increase its value with 1 (for each hit). 
+* The timer does has a function within itself. This function, timerdown, runs always and decreases it's value every second by 1, until it reaches zero. Then it wil call the score to put its value within the highscoreboard
+* The highscores also has function within. This function, sethighscore, will be called once after the object has been placed in the world (automatically of course). This function/script will subcribe on a topic to receive every message with that topic within, in the code this topic is: "hbo_ict_vr_game_score" and will publish a empty ({0}) message on the topic: 'request_scoretopic'. Now this function will continue only when it has a message received from his subscribed topic: "hbo_ict_vr_game_score". If another (python) file, called highscorepublisher.py, is ran during this time, the file will simply receive the published empty message and send/publish a leaderboard string message on the "hbo_ict_vr_game_score" topic (more information on the extern files section)
+
+## Sky
+## Arena
+## Floor
+
 
 # Bugs
 - The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
