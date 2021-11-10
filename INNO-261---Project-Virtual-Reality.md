@@ -1,4 +1,5 @@
 # Welcome to the WebVR-Demo wiki!
+# Testregeltje
 
 We wanted to visualize some of the majors of HBO-ICT using Virtual Reality. To make this happen we created three different minigames in VR. Each minigame represents a different major. Below is a link to each minigame wiki page:
  - [Tardis](https://github.com/HU-ICT-LAB/WebVR-Demo/wiki/Tardis)
