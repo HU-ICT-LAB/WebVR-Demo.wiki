@@ -40,8 +40,8 @@ Both the Camera and the VR Controllers are connected with the parent entity, rig
 * The aabb-colider gives complex True value back when the controller is collide with a other entity type, in our case a-box (hitbox)
 * When the aabb-colider gives this true value, the function Hit is ran. This function wil increase the score value of the entity score with 1.
 
-
 # Algoritm
+![Sketch AI Algoritm](https://cdn.discordapp.com/attachments/892410478570139710/907561628764106812/unknown.png)
 
 # Bugs
 - The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
