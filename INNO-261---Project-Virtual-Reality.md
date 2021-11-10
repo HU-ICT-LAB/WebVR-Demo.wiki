@@ -1,5 +1,12 @@
-# Welcome to the WebVR-Demo wiki!
-# Testregeltje
+# Preface
+
+The team 'INNO 261 excists out of seven 3rd year students of the HBO - ICT education from the 'Hogeschool Utrecht' (HU). We came together from different specialisations of ICT into a diverse projectgroup. This wiki is a product of the whole team. It goes into further detail about the context of the project, the client and our common goal and the technical details of the deliverables presented.
+First we tell something about the start of the project and how we ended up with the client for the current 'Virtual Reality' project.
+
+After a false start with our initial client we started f
+Het team ‘INNO 261’ bestaat uit zeven 3ejaars studenten van de opleiding HBO – ICT en komen uit verschillende uitstroomrichtingen in dit project bij elkaar. Na een valse start bij onze initiële opdrachtgever Defensie zijn we begonnen aan het project ‘VR-showcase’ bij het instituut voor ICT van de Hogeschool Utrecht (HU). Onze opdracht bestaat uit het maken van een scenario in een Virtual-Reality (VR) wereld. Dit heeft als doel om tijdens openen dagen van de HU inzichtelijk te maken aan toekomstige studenten wat ICT-projecten kunnen inhouden en het verschil tussen de verschillende uitstroomrichtingen te verduidelijken. 
+In dit document gaan we verder in op de context van onze opdracht, de werkwijze die we als projectgroep hebben en wat we gaan opleveren als product.
+
 
 We wanted to visualize some of the majors of HBO-ICT using Virtual Reality. To make this happen we created three different minigames in VR. Each minigame represents a different major. Below is a link to each minigame wiki page:
  - [Tardis](https://github.com/HU-ICT-LAB/WebVR-Demo/wiki/Tardis)
