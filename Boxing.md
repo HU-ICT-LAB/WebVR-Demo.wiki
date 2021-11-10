@@ -25,9 +25,13 @@ The scoreboard consists of 9 invidualy objects. 5 of them are blocks/boxes, whic
 * The **highscores** also has function within. This function, sethighscore, will be called once after the object has been placed in the world (automatically of course). This function/script will subcribe on a topic to receive every message with that topic within, in the code this topic is: "hbo_ict_vr_game_score" and will publish a empty ({0}) message on the topic: 'request_scoretopic'. Now this function will continue only when it has a message received from his subscribed topic: "hbo_ict_vr_game_score". If another (python) file, called highscorepublisher.py, is ran during this time, the file will simply receive the published empty message and send/publish a leaderboard string message on the "hbo_ict_vr_game_score" topic (more information on the !extern files! section), which our sethighscore function receives and uses to update the highscoretext value.
 
 ## Sky
-## Arena
-## Floor
+The Sky is a simple panorama background called up with #sky from the assets, where it's loaded in from the textures folder.
 
+## Arena
+The arena is 1 yellow hollow cylinder that moves up with a position animation
+
+## Floor
+The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
 # Bugs
 - The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
