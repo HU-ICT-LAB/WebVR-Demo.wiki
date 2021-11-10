@@ -33,6 +33,16 @@ The arena is 1 yellow hollow cylinder that moves up with a position animation
 ## Floor
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
+# Hiting and Moving
+Both the Camera and the VR Controllers are connected with the parent entity, rig. Each controller has a couple of functions within it: aabb-colider, oculus-touch-controls, thumbsticklogging & hit.
+* Oculus-touch-controls makes sure that the controllers are visible in the game
+* Thumbsticklogging logs the thumbsticks when pressed
+* The aabb-colider gives complex True value back when the controller is collide with a other entity type, in our case a-box (hitbox)
+* When the aabb-colider gives this true value, the function Hit is ran. This function wil increase the score value of the entity score with 1.
+
+
+# Algoritm
+
 # Bugs
 - The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
 - The updatescore on the leaderboard seems to have some delay of working
