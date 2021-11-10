@@ -1,5 +1,6 @@
 # Description
 In the Boxing Minigame you can fight an AI-bot which predicts your movements. The AI-bot won't fight back, but you can calculate how much punches you can hit within a minute. Eventually you get a score and your highscore will be presented in a Scoreboard. This scoreboard is updated everytime someone is in the top 10.
+
 ![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/892410478570139710/907984855978110976/unknown.png)
 
 # AI-Representation
@@ -42,6 +43,7 @@ Both the Camera and the VR Controllers are connected with the parent entity, rig
 
 # Algoritm
 ![Sketch AI Algoritm](https://cdn.discordapp.com/attachments/892410478570139710/907561628764106812/unknown.png)
+
 Seen on the picture above, to let the robot dodge an attack, we need to determine the next place of the controller. We do this by plotting 2 points and predicting the third point. If this third point is hit within the hitbox then the robot needs to move away from it. The direction and where is determined by the modeldodgemovement function. This will compare the hitpoint and the middlepoint. If the distance is low then the dodge amount is high.
 
 # Bugs
