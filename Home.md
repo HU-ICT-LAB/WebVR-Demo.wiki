@@ -28,8 +28,8 @@ WebVR-Demo:
 
 # Deployment 
 To run our project there are two things you need:
-- active internet connection
-- connection to local area network
+- active internet connection on the headset and pc
+- connection to local area network on the headset and pc
 - python
 
 step 1:
