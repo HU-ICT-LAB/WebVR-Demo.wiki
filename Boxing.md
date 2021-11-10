@@ -1,6 +1,6 @@
 # Description
 In the Boxing Minigame you can fight an AI-bot which predicts your movements. The AI-bot won't fight back, but you can calculate how much punches you can hit within a minute. Eventually you get a score and your highscore will be presented in a Scoreboard. This scoreboard is updated everytime someone is in the top 10.
-![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/892410478570139710/894203292450684978/unknown.png)
+![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/892410478570139710/907984855978110976/unknown.png)
 
 # AI-Representation
 During the game you will notice that Robot aka Bender is able to predict and dodge punches. This is complety done with AI algoritms, we will talk about this deeper in the !Algoritm! section.
