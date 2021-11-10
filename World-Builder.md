@@ -27,3 +27,4 @@ FLORIS
 
 
 ## Delete an object with left-hand controller
+ After adding objects we wanted to making it possible to remove objects with left hand controller. To do that we used the Raycaster method to get the object and remove it from the scene.
