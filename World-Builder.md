@@ -14,7 +14,7 @@ FLORIS
 For this game, we did a lot of specific things that we will explain further in this part of the wiki.
 
 ## Perlin Noise
-FLORIS
+We wanted to generate a random terrain, this because else all the worlds would lookalike. But before we could get started on generating random terrain we had to find an algorithm to generate a height map we could turn into a 3D object. We choose Perlin noise. The reason for this is that this is one of the most used terrain generation algorithms and there are a lot of sources.
 
 ## Terrain generation
 FLORIS
