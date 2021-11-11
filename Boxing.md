@@ -11,7 +11,7 @@
 * [Algoritm](#algoritm)
 * [Extern Files](#externfiles)
 * [Bugs](#bugs)
-* [Version History](#versionhistory)
+* [Version History](#versionshistory)
 
 # Description
 <a name="description"/>
@@ -57,7 +57,7 @@ The arena is 1 yellow hollow cylinder that moves up with a position animation
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
 # Hitting and Moving
-<a name="hitting"/>
+<a name="hit"/>
 Both the Camera and the VR Controllers are connected with the parent entity, rig. Each controller has a couple of functions within it: aabb-colider, oculus-touch-controls, thumbsticklogging & hit.
 * Oculus-touch-controls makes sure that the controllers are visible in the game
 * Thumbsticklogging logs the thumbsticks when pressed
@@ -84,6 +84,7 @@ Seen on the picture above, to let the robot dodge an attack, we need to determin
 
 
 # Versions History
+<a name="versionshistory"/>
 ## Environment Sketch Project
 * **V4:** _8-11-21_ Score gets saved in txt file and leaderboard gets updated with mqtt client and python
 * **V3:** _4-11-21_ Interactions now adds score + Scoreboard material and placement changed
