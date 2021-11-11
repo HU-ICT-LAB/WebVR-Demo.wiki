@@ -1,3 +1,6 @@
+
+<img src="https://media.giphy.com/media/GsZLFCETAC3xw93Dtn/giphy.gif" width="600" height="200" />
+
 # Field of View
 * [Description](#description)
 * [TI-Representation](#ti)
