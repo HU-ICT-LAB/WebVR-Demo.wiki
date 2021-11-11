@@ -1,3 +1,5 @@
+We, Ruben and Charlie, are Artificial Intelligence Students on the Utrecht University of Applied sciences. Our job is to introduce you to Artificial Intelligence with a minigame made by us. This minigame shows you how AI coding looks like and what it can do. The minigame is about fighting a robot that predicts and dodges your moves. This Wiki page will explain every code piece of the AI part detailed.
+
 <img src="https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif" width="600" height="200" />
 
 # Field of View
