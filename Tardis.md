@@ -16,7 +16,7 @@
 <a name="description"/>
 The Tardis game is more of an experience than a game. We created an infinite world with multiple ways of moving around. The user can then experience the effects of these movement methods, are they nauseating or not, are they intuitive?
 
-![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/892410478570139710/907984855978110976/unknown.png)
+![Tardis-world](https://cdn.discordapp.com/attachments/892410436081831986/908307838407942144/tardis_world.png)
 
 # TI-Representation
 As TI representation, we plan to add a robot arm. This robot arm is specifically the URE3 by universal robots. The robot will be controlled from inside the VR game. We do this by using an ESP8266. This little microcontroller will connect with the MQTT server and receive commands over MQTT. It then interprets those commands and checks if they can be applied to the robot arm without trouble. If the ESP deems the command correct it will send a command to the robot arm over a socket connection. This command is a string that contains the desired movement in the form of code in the language URScript. URScript is a programing language made by Universal Robots specifically designed for their UR robot series.
