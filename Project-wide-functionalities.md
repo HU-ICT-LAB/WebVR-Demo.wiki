@@ -1,4 +1,7 @@
-# MQTT
+#Global Functionalities
+In the project we also have some functionalities which each game can use. These functionalities can be found in the top level scripts folder. On this page we will describe these functionalities.
+
+## MQTT
 
 To enable communication between multiple devices we make use of the MQTT protocol. The MQTT protocol is a lightweight communication protocol based on TCP but can be implemented on many forms of data transportation.<br>
 Our MQTT client is based on 2 Javascript files:
@@ -19,7 +22,7 @@ This function allows the user to subscribe to a specified topic wich will notify
 <br><br>
 The MQTT client uses a TLS connection because browsers do not allow to connect to a non-secure connection over a HTTPS connection. This is also why we use a public broker. It is possible to create a local broker that uses SSL/TLS. But it makes use of self-signed certificates and some browsers do not accept TLS/SSL WebSocket connections to servers that use self-signed certificates.
 
-# Player Clone
+## Player Clone
 
 For a nice visualization of the player in the game we created a digital clone. The clone is made out of two parts. A logger and a visualizer. The logger is a component in A-Frame that can be attached to the camera rig. It will then send the positions and rotations of the headset and controllers over MQTT to the ```hbo_ict_vr_game_player_stats``` topic. 
 
