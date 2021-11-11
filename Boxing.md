@@ -141,7 +141,7 @@ The python file consists of 5 functions and a client connector which connects it
 <a name="bugs"/>
 
 - The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
-- The updatescore on the leaderboard seems to have some delay of working
+- The updatescore on the leaderboard with VR doesn't work and stops at 1 second
 
 
 # Versions History
