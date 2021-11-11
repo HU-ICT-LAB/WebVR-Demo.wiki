@@ -1,3 +1,5 @@
+![Banner](https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif)
+
 # Field of View
 * [Description](#description)
 * [AI-Representation](#ai)
