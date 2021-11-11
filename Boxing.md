@@ -94,11 +94,12 @@ Javascript & Html have difficulties with reading other files so we use a python 
 <a name="versionshistory"/>
 
 ## Environment Sketch Project
-
-* **V4:** _8-11-21_ Score gets saved in txt file and leaderboard gets updated with mqtt client and python
-* **V3:** _4-11-21_ Interactions now adds score + Scoreboard material and placement changed
-* **V2:** _1-11-21_ VR Controllers interacts with the Bender model 
 * **V1:** _26-10-21_ Created a Boxing environment using [Danilo's Tutorial](https://www.youtube.com/playlist?list=PL8MkBHej75fJD-HveDzm4xKrciC5VfYuV) with a [simple robot Model](https://sketchfab.com/3d-models/bender-bending-rodriguez-fc8de4f5db924365bc0bc3b4ba757629).
+* **V2:** _1-11-21_ VR Controllers interacts with the Bender model 
+* **V3:** _4-11-21_ Interactions now adds score + Scoreboard material and placement changed
+* **V4:** _8-11-21_ Score gets saved in txt file and leaderboard gets updated with mqtt client and python
+
+
 
 ## Commands & AI-Movement
 * **V1:** _26-10-21_ --
