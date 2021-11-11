@@ -1,12 +1,15 @@
 # Description
+<a name="description"/>
 In the Boxing Minigame you can fight an AI-bot which predicts your movements. The AI-bot won't fight back, but you can calculate how much punches you can hit within a minute. Eventually you get a score and your highscore will be presented in a Scoreboard. This scoreboard is updated everytime someone is in the top 10.
 
 ![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/892410478570139710/907984855978110976/unknown.png)
 
 # AI-Representation
+<a name="ai"/>
 During the game you will notice that Robot aka Bender is able to predict and dodge punches. This is complety done with AI algoritms, we will talk about this deeper in the [algoritm](#algoritm)  section.
 
 # Deployment
+<a name="deployment"/>
 Run the server.py:
 ```sh
    python server.py
@@ -16,25 +19,30 @@ Let the highscorepublisher.py run in the background
    cd WebVR-Demo\scripts
    python highscorepublisher.py
 ```
-Run the main file, index.html, in the html ide of chrome. Deze is te vinden in de scripts folder
+Run the main file aka index.html, in the html ide or chrome. This main file can be found in the scripts folder
 
 # Environment
 ## Scoreboard
+<a name="scoreboard"/>
 The scoreboard consists of 9 invidualy objects. 5 of them are blocks/boxes, which represents the construction itself, 1 is a unimportant decorative Circle, and the other 3 are text entities: score, timer, highscores. 
 * The **score** has no function within itself, but can be called up during a use of a hit component to increase its value with 1 (for each hit). 
 * The **timer** does has a function within itself. This function, timerdown, runs always and decreases it's value every second by 1, until it reaches zero. Then it wil call the score to put its value within the highscoreboard
 * The **highscores** also has function within. This function, sethighscore, will be called once after the object has been placed in the world (automatically of course). This function/script will subcribe on a topic to receive every message with that topic within, in the code this topic is: "hbo_ict_vr_game_score" and will publish a empty ({0}) message on the topic: 'request_scoretopic'. Now this function will continue only when it has a message received from his subscribed topic: "hbo_ict_vr_game_score". If another (python) file, called highscorepublisher.py, is ran during this time, the file will simply receive the published empty message and send/publish a leaderboard string message on the "hbo_ict_vr_game_score" topic (more information on the !extern files! section), which our sethighscore function receives and uses to update the highscoretext value.
 
 ## Sky
+<a name="sky"/>
 The Sky is a simple panorama background called up with #sky from the assets, where it's loaded in from the textures folder.
 
 ## Arena
+<a name="arena"/>
 The arena is 1 yellow hollow cylinder that moves up with a position animation
 
 ## Floor
+<a name="floor"/>
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
-# Hiting and Moving
+# Hitting and Moving
+<a name="hitting"/>
 Both the Camera and the VR Controllers are connected with the parent entity, rig. Each controller has a couple of functions within it: aabb-colider, oculus-touch-controls, thumbsticklogging & hit.
 * Oculus-touch-controls makes sure that the controllers are visible in the game
 * Thumbsticklogging logs the thumbsticks when pressed
@@ -50,10 +58,12 @@ Both the Camera and the VR Controllers are connected with the parent entity, rig
 Seen on the picture above, to let the robot dodge an attack, we need to determine the next place of the controller. We do this by plotting 2 points and predicting the third point. If this third point is hit within the hitbox then the robot needs to move away from it. The direction and where is determined by the modeldodgemovement function. This will compare the hitpoint and the middlepoint. If the distance is low then the dodge amount is high.
 
 # Extern Files
-<a name="extern files"/>
+<a name="externfiles"/>
 
 
 # Bugs
+<a name="bugs"/>
+
 - The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
 - The updatescore on the leaderboard seems to have some delay of working
 
