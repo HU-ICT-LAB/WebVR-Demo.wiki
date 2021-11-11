@@ -1,5 +1,4 @@
-<img src="https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif" width="900" height="200" />
-<img src="https://media.giphy.com/media/ULSPMYI8zMb8ZcTUko/giphy.gif" width="900" height="200" />
+<img src="https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif" width="600" height="200" />
 
 # Field of View
 * [Description](#description)
@@ -92,8 +91,8 @@ Seen on the picture above, to let the robot dodge an attack, we need to determin
 
 # Versions History
 <a name="versionshistory"/>
-
 ## Environment Sketch Project
+
 * **V4:** _8-11-21_ Score gets saved in txt file and leaderboard gets updated with mqtt client and python
 * **V3:** _4-11-21_ Interactions now adds score + Scoreboard material and placement changed
 * **V2:** _1-11-21_ VR Controllers interacts with the Bender model 
