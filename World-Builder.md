@@ -3,10 +3,10 @@
 
 # Description
 
-This showcase has been made by Floris Videler (floris.videler@student.hu.nl) and SHAWN voor, achternaam en email!. And we choose to work on a small world builder showcase. This because we think this shows both a lot of components of SD but also some of AI. In this showcase you can walk around in a flat area or a random generated terrain and place or delete blocks to your heart's content. Now this showcase is a sort of game, however this could also be a architects tool to help build and design houses! But for now it's a game to attract new students.
+This showcase has been made by Floris Videler (floris.videler@student.hu.nl) and Shahin Basht Bavian (shahin.bashtbavian@student.hu.nl). And we choose to work on a small world builder showcase. This because we think this shows both a lot of components of SD but also some of AI. In this showcase you can walk around in a flat area or a random generated terrain and place or delete blocks to your heart's content. Now this showcase is a sort of game, however this could also be a architects tool to help build and design houses! But for now it's a game to attract new students.
 
 # Features
-For this showcase we we added a lot of features which will be shown in this section and will be explained in more details.
+For this showcase, we added a lot of features which will be shown in this section and will be explained in more details.
 
 ## Perlin Noise
 **Connected issues:** [Basic world / map generation algorithm](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/10)<br>
@@ -27,20 +27,27 @@ Now that we have a 2D map we need to make it a 3D terrain. We can do this by usi
 As you saw we have a 3D terrain, however we need it to be flat in the middle. This is the area where the player can build or play. As of now we carve out a square, however we did not yet smooth with out to make in fit in with the rest of the terrain. This will add a lot more life to the showcase.
 ![Terrain with playable area](https://florisvideler.nl/assets/images/inno/terrainwithflat.png)
 
-## [Raycaster](https://aframe.io/docs/1.2.0/components/raycaster.html)
+## Raycaster
 Raycaster is a component that provides line-based intersection testing with a [Raycaster](https://en.wikipedia.org/wiki/Ray_casting).
 Raycasting is a method of extending a line from an origin towards a direction to check whether the line intersects with other entities. Using this method helped us to create the functions for add, snap and delete objects.
 
-## [Add objects with right-hand controller](../issues/13)
+## Add objects with right-hand controller
+**Connected issues: [Add object](../issues/13)<br>
 To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called Raycaster to get the position of where the joystick faced and created a function to get the position from Raycaster and add an object in that position.
 
-![Adding objects](https://user-images.githubusercontent.com/43300849/141296534-759df9e8-c6ae-4d93-b4aa-5e00cd0ad558.png)
+![Adding objects](https://user-images.githubusercontent.com/43300849/141308981-66ead2cd-9eea-4192-8963-bdf0f0a2990b.gif)
 
-## [Snap objects together](../issues/28)
+## Snap objects together
+**Connected issues: [Snap object](../issues/28)<br>
 To be able to snap objects together we had to add a function to the block so they can snap together. To do that we used the Raycaster method to get the position of the block and make a grid and add a block next to the other block or on top of the other block.
 
-## [Delete an object with left-hand controller](../issues/26)
+![Snapping objects](https://user-images.githubusercontent.com/43300849/141309464-1bc549ad-bc07-4156-aab1-68ab921773d3.gif)
+
+## Delete an object with left-hand controller
+**Connected issues: [delete object](../issues/26)<br>
 After adding objects we wanted to make it possible to remove objects with left-hand controller. To do that we used the Raycaster method to get the object and remove it from the scene.
+
+![Deleting objects](https://user-images.githubusercontent.com/43300849/141309282-fa0c88b8-c06f-4da9-87de-7bf01019849d.gif)
 
 # Known bugs and limitations
 - There is a bug that you can add an object underground in some places.
