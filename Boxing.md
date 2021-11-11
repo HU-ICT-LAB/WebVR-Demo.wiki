@@ -64,6 +64,8 @@ The arena is 1 yellow hollow cylinder that moves up with a position animation
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
 ### Issues
+#### Issues
+##### Issues
 * [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25)
 * [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14)
 
