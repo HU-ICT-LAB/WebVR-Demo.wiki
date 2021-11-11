@@ -2,12 +2,13 @@
 <img src="https://media.giphy.com/media/Qrq4FXsVNah4brAN8Z/giphy.gif" width="600" height="200" />
 
 # Description
- In this game, you will spawn in a random world that you can create things with blocks.
+In this showcase you can play with a small world builder game made for the project INNO 261. This small demo shows mostly SD and some AI components. These will all be shown in this wiki page.
 
 # Specific things (Inleiding, context, decharge en bronnen (APA)) <- Need new title
 For this game, we did a lot of specific things that we will explain further in this part of the wiki.
 
 ## Perlin Noise
+**Connected issues:** [Basic world / map generation algorithm](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/10)
 We wanted to generate a random terrain, this because else all the worlds would lookalike. But before we could get started on generating random terrain we had to find an algorithm to generate a height map we could turn into a 3D object. We choose Perlin noise. The reason for this is that this is one of the most used terrain generation algorithms and there are the most sources available. This doesn't mean that this makes it an easy algorithm, to get a better understanding we used a lot of blogs and articles: [Understanding Perlin Noise](https://adrianb.io/2014/08/09/perlinnoise.html) & [Perlin Noise: A Procedural Generation Algorithm](https://rtouti.github.io/graphics/perlin-noise-algorithm) are the most used.
 
 After struggling for a while getting the algorithm to work in JavaScript, we got a 2D demo working. You can see this in the image below 
@@ -15,6 +16,7 @@ After struggling for a while getting the algorithm to work in JavaScript, we got
 ![Perlin noise 2D demo](https://florisvideler.nl/assets/images/inno/perlin.png)
 
 ## Terrain generation
+**Connected issues:** [Map / world generation algoritme implementeren in A frame](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/11)
 Now that we have a 2D map we need to make it a 3D terrain. We can do this by using the 2D map as a height map to create a 3D model. This turned out harder than expected. The plan was to create a plane and edit the vertices as shown on this page [A-frame geometry](https://aframe.io/docs/1.2.0/components/geometry.html). However this wasn't possible anymore, the underlying 3D rendered [Three.js](https://threejs.org/) changed the way vertices can be changed on a plane. This had mostly to do with performance, you can only edit the [buffer](https://github.com/mrdoob/three.js/issues/1717). After getting the hang of this we were able to generate a 3D terrain.
 
 ![Perlin noise 3D terrain demo](https://florisvideler.nl/assets/images/inno/3dperlin.png)
