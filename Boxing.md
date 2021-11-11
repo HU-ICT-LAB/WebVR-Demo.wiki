@@ -63,6 +63,10 @@ The arena is 1 yellow hollow cylinder that moves up with a position animation
 <a name="floor"/>
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
+### Issues
+* [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25)
+* [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14)
+
 # Hitting and Moving
 <a name="hit"/>
 Both the Camera and the VR Controllers are connected with the parent entity, rig. Each controller has a couple of functions within it: aabb-colider, oculus-touch-controls, thumbsticklogging & hit.
@@ -73,7 +77,7 @@ Both the Camera and the VR Controllers are connected with the parent entity, rig
 
 ### Issues
 * [Add scoring system ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
-* [Learning Receiving Data From VR sensors] (https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
+* [Learning Receiving Data From VR sensors](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
 
 # Algoritm
 <a name="algorithm"/>
@@ -100,7 +104,7 @@ The python file consists of 5 functions and a client connector which connects it
 
 ### Issues
 * [Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49)
-* [Scoring System] (https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
+* [Scoring System](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
 
 # Bugs
 <a name="bugs"/>
