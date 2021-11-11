@@ -63,8 +63,6 @@ The arena is 1 yellow hollow cylinder that moves up with a position animation
 <a name="floor"/>
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
-### Issues
-#### Issues
 ##### Issues
 * [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25)
 * [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14)
@@ -77,7 +75,7 @@ Both the Camera and the VR Controllers are connected with the parent entity, rig
 * The aabb-colider gives complex True value back when the controller is collide with a other entity type, in our case a-box (hitbox)
 * When the aabb-colider gives this true value, the function Hit is ran. This function wil increase the score value of the entity score with 1.
 
-### Issues
+##### Issues
 * [Add scoring system ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
 * [Learning Receiving Data From VR sensors](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
 
@@ -104,7 +102,7 @@ The python file consists of 5 functions and a client connector which connects it
 * getleaderboard: reads the leaderboard txt and returns it
 * on_message: determines which functions needs to be ran on the topic of the message
 
-### Issues
+##### Issues
 * [Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49)
 * [Scoring System](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
 
