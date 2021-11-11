@@ -4,7 +4,7 @@ In the Boxing Minigame you can fight an AI-bot which predicts your movements. Th
 ![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/892410478570139710/907984855978110976/unknown.png)
 
 # AI-Representation
-During the game you will notice that Robot aka Bender is able to predict and dodge punches. This is complety done with AI algoritms, we will talk about this deeper in the !Algoritm! section.
+During the game you will notice that Robot aka Bender is able to predict and dodge punches. This is complety done with AI algoritms, we will talk about this deeper in the [algoritm](#algoritm)  section.
 
 # Deployment
 Run the server.py:
@@ -42,6 +42,8 @@ Both the Camera and the VR Controllers are connected with the parent entity, rig
 * When the aabb-colider gives this true value, the function Hit is ran. This function wil increase the score value of the entity score with 1.
 
 # Algoritm
+<a name="algorithm"/>
+> ## algorithm
 ![Sketch AI Algoritm](https://cdn.discordapp.com/attachments/892410478570139710/907561628764106812/unknown.png)
 
 Seen on the picture above, to let the robot dodge an attack, we need to determine the next place of the controller. We do this by plotting 2 points and predicting the third point. If this third point is hit within the hitbox then the robot needs to move away from it. The direction and where is determined by the modeldodgemovement function. This will compare the hitpoint and the middlepoint. If the distance is low then the dodge amount is high.
