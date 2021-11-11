@@ -48,6 +48,8 @@ To allow the user to move around in the world we have implemented 3 ways of move
 2. Moving by jogging in place
 3. Moving further than the distance in real life
 
+These movement methods are implemented in tardis-world/scripts/movement.js
+
 ## Moving with Joysticks
 <a name="Joysticks"/>
 To enable the user to move around the world we first implemented moving with joysticks. Using this technique the user can move in the direction they are looking when the move the thumbsticks/joysticks on their controller forward. 
