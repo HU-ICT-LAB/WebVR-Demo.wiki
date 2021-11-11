@@ -48,7 +48,7 @@ To allow the user to move around in the world we have implemented 3 ways of move
 2. Moving by jogging in place
 3. Moving further than the distance in real life
 
-These movement methods are implemented in tardis-world/scripts/movement.js
+These movement methods are implemented in ```tardis-world/scripts/movement.js```
 
 ## Moving with Joysticks
 <a name="Joysticks"/>
