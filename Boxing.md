@@ -85,7 +85,7 @@ Both the Camera and the VR Controllers are connected with the parent entity, rig
 
 Seen on the picture above, to let the robot dodge an attack, we need to determine the next place of the controller. We do this by plotting 2 points and predicting the third point. If this third point is hit within the hitbox then the robot needs to move away from it. The direction and where is determined by the modeldodgemovement function. This will compare the hitpoint and the middlepoint. If the distance is low then the dodge amount is high.
 
-As said above, our algorithm works by getting two positions and making a trajectory. When the opponent is in the trajecotries path it will move to the side to dodge the punch. We did this in a few steps explained below:
+As said above, our algorithm works by getting two positions and making a trajectory. When the opponent is in the trajectories path it will move to the side to dodge the punch. We did this in a few steps explained below:
 
 ## Obtaining coordinates from controllers
 **Connected [User Story](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/15) and [Branch](https://github.com/HU-ICT-LAB/WebVR-Demo/tree/ai-game-hand-positions).**
@@ -104,21 +104,21 @@ This block code below is how your rig setup should look like.
 ### Add delay
 **Connected [commit](https://github.com/HU-ICT-LAB/WebVR-Demo/commit/34686b4fd8af4ea64d57122395c470c5dbac0365).**
 
-Next thing to add was a delay that shows the coordinates every so often, for excemple every 0.5 seconds. This is done by comparing the tick to the last tick that ran the code and if the difference is above 500 miliseconds then it is run again.
+The next thing to add was a delay that shows the coordinates every so often, for example, every 0.5 seconds. This is done by comparing the tick to the last tick that ran the code and if the difference is above 500 milliseconds then it is run again.
 
 ## The trajectory
 **Connected [User Story](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/16) and [File](https://github.com/HU-ICT-LAB/WebVR-Demo/blob/ai-game-dodge-algorithm/ai-game/scripts/trajectory.js).**
 
-Now we can optain the hand positions, we could calculate the trajectory. How we did this is by calculating the difference between the two coordinates and deviding that by 10 to get small steps. These steps are added to the first measured position of the hand until it reached a length of 1 meter. 
+Now we can obtain the hand positions, we could calculate the trajectory. How we did this is by calculating the difference between the two coordinates and dividing that by 10 to get small steps. These steps are added to the first measured position of the hand until it reached a length of 1 meter. 
 
-To better understand what is done we have a array with only the first measured position of the hand. Then we take te last coordinate of the array and add the step to it and append that to the array untail the difference between the first measured position and the last coordinate of the array is larger then 1 meter. Now we have a array with steps.
+To better understand what is done we have an array with only the first measured position of the hand. Then we take the last coordinate of the array and add the step to it and append that to the array until the difference between the first measured position and the last coordinate of the array is larger than 1 meter. Now we have an array with steps.
 
 ## Check if opponent is in the trajectory
 **Connected [Issue](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/91).**
 
-To check if the opponent is in the trajectories path we first need to get the positions of the opponent. We do this by optaining the position of the opponent. Then we want two corners of the opponent. This is done with the positionsOfBox() function where the input is the opponent. To get corner 1 we devide the width, height and depth by 2 and multiply this by the scale. This number is subtracted from the position. To calculate corner 2 we do the excact same but instead of subtracting we add it to the position.
+To check if the opponent is in the trajectories path we first need to get the positions of the opponent. We do this by obtaining the position of the opponent. Then we want two corners of the opponent. This is done with the positionsOfBox() function where the input is the opponent. To get corner 1 we divide the width, height, and depth by 2 and multiply this by the scale. This number is subtracted from the position. To calculate corner 2 we do the exact same but instead of subtracting we add it to the position.
 
-Now that we know the coordinates of the opponent we can filter the array with coordinates to only have coordinates that are inside of the opponents coordinates. This is done using the checkIfGonnaHit() function. This function runs through every item in the array, checks if the x, y and z coordinates are inside the opponent and returns these items.
+Now that we know the coordinates of the opponent we can filter the array with coordinates to only have coordinates that are inside of the opponent's coordinates. This is done using the checkIfGonnaHit() function. This function runs through every item in the array, checks if the x, y, and z coordinates are inside the opponent, and returns these items.
 
 If the expected value is gonna hit in the robot, then the robot is gonna calculate how much he needs to dodge. This is done with the middlepoint of the robot. If the expected point is close to the middlepoint, the bot moves more then when it's further from the middlepoint. Also the robot will dodge the opposite direction of the expected point.
 
@@ -143,7 +143,13 @@ The python file consists of 5 functions and a client connector which connects it
 <a name="bugs"/>
 
 - The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
-- The updatescore on the leaderboard with VR doesn't work and stops at 1 second
+- The updatescore on the leaderboard with VR doesn't work and stops at 1 second.
+- The dodge movement when testing moved forward and right instead of only right.
+
+# Limitations
+<a name="Limitations"/>
+- The trajectory component only uses the right hand, meaning the component only calculates the trajectory of the right hand and the opponent only moves when you punch with your right hand.
+- The time between checking the position of the hand is (hardcoded) set to 0.5 seconds but eventually want to make it so you could give it as input of the component.
 
 
 # Versions History
