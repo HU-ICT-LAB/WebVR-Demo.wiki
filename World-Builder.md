@@ -33,7 +33,7 @@ Raycasting is a method of extending a line from an origin towards a direction to
 
 ## Add objects with right-hand controller
 **Connected issues: [Add object](../issues/13)<br>
-To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called Raycaster to get the position of where the joystick faced and created a function to get the position from Raycaster and add an object in that position.
+To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called Raycaster to get the position of where the joystick faced and created a function to get the position from Raycaster and add an object in that position. For objects we use a-mixin which is a reusable bundle of components and we can use it to create voxels which is an object like a box but attached with a few custom a frame attachments.
 
 ![Adding objects](https://user-images.githubusercontent.com/43300849/141308981-66ead2cd-9eea-4192-8963-bdf0f0a2990b.gif)
 
