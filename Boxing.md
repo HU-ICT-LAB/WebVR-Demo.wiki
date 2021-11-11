@@ -71,6 +71,10 @@ Both the Camera and the VR Controllers are connected with the parent entity, rig
 * The aabb-colider gives complex True value back when the controller is collide with a other entity type, in our case a-box (hitbox)
 * When the aabb-colider gives this true value, the function Hit is ran. This function wil increase the score value of the entity score with 1.
 
+### Issues
+* [Add scoring system ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
+* [Learning Receiving Data From VR sensors] (https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
+
 # Algoritm
 <a name="algorithm"/>
 
@@ -93,6 +97,10 @@ The python file consists of 5 functions and a client connector which connects it
 * updateleaderboard: changes the leaderboard txt with the new score input
 * getleaderboard: reads the leaderboard txt and returns it
 * on_message: determines which functions needs to be ran on the topic of the message
+
+### Issues
+* [Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49)
+* [Scoring System] (https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
 
 # Bugs
 <a name="bugs"/>
