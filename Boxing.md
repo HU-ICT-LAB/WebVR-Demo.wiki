@@ -66,26 +66,26 @@ The arena is 1 yellow hollow cylinder that moves up with a position animation
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
 # Hitting and Moving
+**Connected Issues:** [Add scoring system ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47) & [Learning Receiving Data From VR sensors](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
+
 <a name="hit"/>
+
 Both the Camera and the VR Controllers are connected with the parent entity, rig. Each controller has a couple of functions within it: aabb-colider, oculus-touch-controls, thumbsticklogging & hit.
 * Oculus-touch-controls makes sure that the controllers are visible in the game
 * Thumbsticklogging logs the thumbsticks when pressed
 * The aabb-colider gives complex True value back when the controller is collide with a other entity type, in our case a-box (hitbox)
 * When the aabb-colider gives this true value, the function Hit is ran. This function wil increase the score value of the entity score with 1.
 
-##### Issues
-* [Add scoring system ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
-* [Learning Receiving Data From VR sensors](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
-
 # Algoritm
 <a name="algorithm"/>
-
 
 ![Sketch AI Algoritm](https://cdn.discordapp.com/attachments/892410478570139710/907561628764106812/unknown.png)
 
 Seen on the picture above, to let the robot dodge an attack, we need to determine the next place of the controller. We do this by plotting 2 points and predicting the third point. If this third point is hit within the hitbox then the robot needs to move away from it. The direction and where is determined by the modeldodgemovement function. This will compare the hitpoint and the middlepoint. If the distance is low then the dodge amount is high.
 
 # Extern Files
+**Connected Files:**[Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49) & [Scoring System](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
+
 <a name="externfiles"/>
 
 Javascript & Html have difficulties with reading other files so we use a python file for this, called Highscorepublisher.py .
@@ -99,10 +99,6 @@ The python file consists of 5 functions and a client connector which connects it
 * updateleaderboard: changes the leaderboard txt with the new score input
 * getleaderboard: reads the leaderboard txt and returns it
 * on_message: determines which functions needs to be ran on the topic of the message
-
-##### Issues
-* [Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49)
-* [Scoring System](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
 
 # Bugs
 <a name="bugs"/>
