@@ -1,5 +1,5 @@
-![Banner](https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif)
-<img src="https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif" width="48">
+<img src="https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif" width="900" height="200" />
+<img src="https://media.giphy.com/media/ULSPMYI8zMb8ZcTUko/giphy.gif" width="900" height="200" />
 
 # Field of View
 * [Description](#description)
