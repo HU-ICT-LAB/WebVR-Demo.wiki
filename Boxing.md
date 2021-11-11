@@ -43,9 +43,13 @@ Let the highscorepublisher.py run in the background
 Run the main file aka index.html, in the html ide or chrome. This main file can be found in the scripts folder
 
 # Environment
-## Scoreboard
 <a name="scoreboard"/>
 
+## Connected Issues
+* [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25)
+* [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14)
+
+## Scoreboard
 The scoreboard consists of 9 invidualy objects. 5 of them are blocks/boxes, which represents the construction itself, 1 is a unimportant decorative Circle, and the other 3 are text entities: score, timer, highscores. 
 * The **score** has no function within itself, but can be called up during a use of a hit component to increase its value with 1 (for each hit). 
 * The **timer** does has a function within itself. This function, timerdown, runs always and decreases it's value every second by 1, until it reaches zero. Then it wil call the score to put its value within the highscoreboard
@@ -62,10 +66,6 @@ The arena is 1 yellow hollow cylinder that moves up with a position animation
 ## Floor
 <a name="floor"/>
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
-
-##### Issues
-* [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25)
-* [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14)
 
 # Hitting and Moving
 <a name="hit"/>
