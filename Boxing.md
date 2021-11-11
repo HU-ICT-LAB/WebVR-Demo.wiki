@@ -81,7 +81,7 @@ Seen on the picture above, to let the robot dodge an attack, we need to determin
 # Extern Files
 <a name="externfiles"/>
 
-
+Javascript & Html have difficulties with reading other files so we use a python file for this called Highscorepublisher.py
 
 # Bugs
 <a name="bugs"/>
@@ -92,6 +92,7 @@ Seen on the picture above, to let the robot dodge an attack, we need to determin
 
 # Versions History
 <a name="versionshistory"/>
+
 ## Environment Sketch Project
 
 * **V4:** _8-11-21_ Score gets saved in txt file and leaderboard gets updated with mqtt client and python
