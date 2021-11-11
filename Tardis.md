@@ -84,6 +84,7 @@ This speed can be controlled via a webpage. ```tardis-world/speed_controll.html`
 
 - The trees of the world are not collidable, which means you can walk through it.
 - The joystick movement does not allow you to move to the left or right, only forwards and backwards
+- the world is not actually infinite as the sky box stops after a certain distance, this breaks the immersion
 
 
 
