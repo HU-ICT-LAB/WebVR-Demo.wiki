@@ -1,4 +1,4 @@
-#Global Functionalities
+# Global Functionalities
 In the project we also have some functionalities which each game can use. These functionalities can be found in the top level scripts folder. On this page we will describe these functionalities.
 
 ## MQTT
