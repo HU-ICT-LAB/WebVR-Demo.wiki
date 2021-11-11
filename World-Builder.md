@@ -33,19 +33,19 @@ Raycasting is a method of extending a line from an origin towards a direction to
 
 ## Add objects with right-hand controller
 **Connected issues: [Add object](../issues/13)<br>
-To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called Raycaster to get the position of where the joystick faced and created a function to get the position from Raycaster and add an object in that position. For objects we use a-mixin which is a reusable bundle of components and we can use it to create voxels which is an object like a box but attached with a few custom a frame attachments.
+To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called [Raycaster](https://aframe.io/docs/1.2.0/components/raycaster.html) to get the position of where the joystick faced and created a function to get the position from [Raycaster](https://aframe.io/docs/1.2.0/components/raycaster.html) and add an object in that position. For objects we use [a-mixin](https://aframe.io/docs/1.2.0/core/mixins.html) which is a reusable bundle of components and we can use it to create voxels which is an object like a box but attached with a few custom a frame attachments.
 
 ![Adding objects](https://user-images.githubusercontent.com/43300849/141308981-66ead2cd-9eea-4192-8963-bdf0f0a2990b.gif)
 
 ## Snap objects together
 **Connected issues: [Snap object](../issues/28)<br>
-To be able to snap objects together we had to add a function to the block so they can snap together. To do that we used the Raycaster method to get the position of the block and make a grid and add a block next to the other block or on top of the other block.
+To be able to snap objects together we had to add a function to the block so they can snap together. To do that we used the [Raycaster](https://aframe.io/docs/1.2.0/components/raycaster.html) method to get the position of the block and make a grid and add a block next to the other block or on top of the other block.
 
 ![Snapping objects](https://user-images.githubusercontent.com/43300849/141309464-1bc549ad-bc07-4156-aab1-68ab921773d3.gif)
 
 ## Delete an object with left-hand controller
 **Connected issues: [delete object](../issues/26)<br>
-After adding objects we wanted to make it possible to remove objects with left-hand controller. To do that we used the Raycaster method to get the object and remove it from the scene.
+After adding objects we wanted to make it possible to remove objects with left-hand controller. To do that we used the [Raycaster](https://aframe.io/docs/1.2.0/components/raycaster.html) method to get the object and remove it from the scene.
 
 ![Deleting objects](https://user-images.githubusercontent.com/43300849/141309282-fa0c88b8-c06f-4da9-87de-7bf01019849d.gif)
 
