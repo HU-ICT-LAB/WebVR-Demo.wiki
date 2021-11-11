@@ -7,10 +7,7 @@
 > * [Moving with Joysticks](#joysticks)
 > * [Moving by jogging in place](#jogging)
 > * [Moving further than the distance in real life](#relative)
-* [Algoritm](#algoritm)
-* [Extern Files](#externfiles)
 * [Bugs](#bugs)
-* [Version History](#versionshistory)
 
 # Description
 <a name="description"/>
