@@ -27,7 +27,7 @@ As you saw we have a 3D terrain, however we need it to be flat in the middle. Th
 Raycaster is a component that provides line-based intersection testing with a [Raycaster](https://en.wikipedia.org/wiki/Ray_casting).
 Raycasting is a method of extending a line from an origin towards a direction to check whether the line intersects with other entities. Using this method helped us to create the functions for add, snap and delete objects.
 
-## Add objects with right-hand controller
+## [#13](../issues/13)Add objects with right-hand controller
 To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called Raycaster to get the position of where the joystick faced and created a function to get the position from Raycaster and add an object in that position.
 
 ![Adding objects](https://imgur.com/a/nEYXykN)
