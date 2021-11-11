@@ -24,7 +24,7 @@ After struggling for a while getting the algorithm to work in JavaScript, we got
 ![Perlin noise 2D demo](https://florisvideler.nl/assets/images/inno/perlin.png)
 
 ## Terrain generation
-Now that we have a 2D map we need to make it a 3D terrain. We can do this by using the 2D map as a height map to create a 3D model. This turned out harder than expected. The plan was to create a plane and edit the vertices as shown on this page (A-frame geometry)[https://aframe.io/docs/1.2.0/components/geometry.html]. 
+Now that we have a 2D map we need to make it a 3D terrain. We can do this by using the 2D map as a height map to create a 3D model. This turned out harder than expected. The plan was to create a plane and edit the vertices as shown on this page [A-frame geometry](https://aframe.io/docs/1.2.0/components/geometry.html). However this wasn't possible anymore, the underlying 3D rendered [Three.js](https://threejs.org/) changed the way vertices can be changed on a plane. This had mostly to do with performance, you can only edit the [buffer](https://github.com/mrdoob/three.js/issues/1717). 
 
 ## Add objects with right-hand controller
  To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called Raycaster to get the position of where the joystick faced and created a function to get the position from Raycaster and add an object in that position.
