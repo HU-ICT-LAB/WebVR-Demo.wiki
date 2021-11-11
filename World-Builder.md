@@ -1,3 +1,6 @@
+
+<img src="https://media.giphy.com/media/Qrq4FXsVNah4brAN8Z/giphy.gif" width="600" height="200" />
+
 # Description
  In this game, you will spawn in a random world that you can create things with blocks.
 
