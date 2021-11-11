@@ -1,3 +1,17 @@
+# Field of View
+* [Description](#description)
+* [TI-Representation](#ti)
+* [Environment](#environment)
+> * [Infinite World](#InfiniteWorld)
+* [Movement](#Movement)
+> * [Moving with Joysticks](#joysticks)
+> * [Moving by jogging in place](#jogging)
+> * [Moving further than the distance in real life](#relative)
+* [Algoritm](#algoritm)
+* [Extern Files](#externfiles)
+* [Bugs](#bugs)
+* [Version History](#versionshistory)
+
 # Description
 <a name="description"/>
 The Tardis game is more of an experience than a game. We created an infinite world with multiple ways of moving around. The user can then experience the effects of these movement methods, are they nauseating or not, are they intuitive?
@@ -8,7 +22,10 @@ The Tardis game is more of an experience than a game. We created an infinite wor
 As TI representation, we plan to add a robot arm. This robot arm is specifically the URE3 by universal robots. The robot will be controlled from inside the VR game. We do this by using an ESP8266. This little microcontroller will connect with the MQTT server and receive commands over MQTT. It then interprets those commands and checks if they can be applied to the robot arm without trouble. If the ESP deems the command correct it will send a command to the robot arm over a socket connection. This command is a string that contains the desired movement in the form of code in the language URScript. URScript is a programing language made by Universal Robots specifically designed for their UR robot series.
 
 # Environment
+<a name="Enviroment"/>
 ## Infinite World
+<a name="InfiniteWorld"/>
+
 To let the player lose sense of space we created a semi infinite world. The user can walk in any direction but wont be able to escape the forest. There are a few components that are needed to create this illusion:
 - Tree generator
 - Tree mover
@@ -23,6 +40,7 @@ To hide the moving of the trees we added a fog component to the scene. The fog i
 
 
 # Movement
+<a name="Movement"/>
 To allow the user to move around in the world we have implemented 3 ways of movement. 
 
 1. Moving with Joysticks
@@ -30,11 +48,13 @@ To allow the user to move around in the world we have implemented 3 ways of move
 3. Moving further than the distance in real life
 
 ## Moving with Joysticks
+<a name="Joysticks"/>
 To enable the user to move around the world we first implemented moving with joysticks. Using this technique the user can move in the direction they are looking when the move the thumbsticks/joysticks on their controller forward. 
 
 We could have used a pre made component for this but decided to do it ourselves to learn more about A-Frame and JavaScript. As we would have to use similar techniques with other planned movement methods.
 
 ## Moving by jogging in place
+<a name="Jogging"/>
 To allow the user to move long distances in the VR world but make it a active experience we implemented this second method. This method causes very little to non nausea compared to the other methods. As you move by "walking" your brain gets tricked into thinking you are actually walking forward. 
 
 We do this by measuring the distance traveled by the headset on the Y axis in the last 20 ticks. If the total distance exceeds the treshold and the movement of the headset on the X and Z axis stay below the threshold it means the player is jogging in place. We can then calculate the distance the player needs to move forward and add this distance to the players location.
@@ -47,6 +67,7 @@ Another problem is looking up and down with the headset, as the y axis also chan
 
 
 ## Moving further than the distance in real life
+<a name="Relative"/>
 Another method we implemented is a bit nauseating but makes you lose track of space very quickly. You walk around in VR like you normally would based on the headsets own movement system, but this movement can be accelerated, deaccelerated and reversed. 
 
 Every tick we calculate the difference of the current player position versus the last player position. This difference is than added onto the position of the camera rig that contains the camera in VR. Without any further calculations the player speed is now doubled.
