@@ -9,10 +9,10 @@ Initially we started our project at the Dutch Minestry of Defence. It should con
 
 # Context of the project
 In this chapter we go into further details about the context of the assignment, the client and conditions of the project.
-## Hogeschool Utrecht
+### Hogeschool Utrecht
 The HU is a university of applied science wich focuses on offering a wide range of studies within the 'hoger beroeps onderwijs' (hbo). The vision as shown on the website of the HU states; "De Hogeschool Utrecht wil een belangrijke bijdrage leveren aan de kwaliteit van (samen)leven in onze stedelijke omgeving (Hogeschool Utrecht, 2021)". This translates freely to "The HU wants to make an important contribution to the quality of living in our urban environment". The customers of the HU are (future)students who would like to get educated and get a degree in a certain field. Our client is Alex Jongman. He is a teacher at the specialization 'Software Development' for the Institute for ICT at the Hogeschool Utrecht. He is stationed in the 'inspiratielab'; HL15 at room 4.062.
 
-## Open house
+### Open house
 The HU organises a number of 'open house' days for future students. The main goal of those events is to inform the new students about what the different educations have to offer. Except the different educations it also gives information about the possible specializations to follow. To prevent students from dropping out in the first year, wich currently is still a formidable percentage, the HU tries to invest in the quality of their open house days.
 One way of achieving that goal for the Institute of ICT is to show different 'student-projects', like our Virtual Reality project and a project about 'laser robots'.
 
