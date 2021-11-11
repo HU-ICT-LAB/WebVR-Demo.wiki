@@ -41,6 +41,10 @@ In the Boxing Minigame you can fight an AI-bot which predicts your movements. Th
 <a name="ai"/>
 During the game you will notice that Robot aka Bender is able to predict and dodge punches. This is complety done with AI algoritms, we will talk about this deeper in the [algoritm](#algoritm)  section.
 
+```sh
+   test
+```
+
 # Deployment
 <a name="deployment"/>
 Run the server.py:
