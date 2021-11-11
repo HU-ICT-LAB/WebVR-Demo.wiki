@@ -45,6 +45,7 @@ Run the main file aka index.html, in the html ide or chrome. This main file can 
 # Environment
 ## Scoreboard
 <a name="scoreboard"/>
+
 The scoreboard consists of 9 invidualy objects. 5 of them are blocks/boxes, which represents the construction itself, 1 is a unimportant decorative Circle, and the other 3 are text entities: score, timer, highscores. 
 * The **score** has no function within itself, but can be called up during a use of a hit component to increase its value with 1 (for each hit). 
 * The **timer** does has a function within itself. This function, timerdown, runs always and decreases it's value every second by 1, until it reaches zero. Then it wil call the score to put its value within the highscoreboard
