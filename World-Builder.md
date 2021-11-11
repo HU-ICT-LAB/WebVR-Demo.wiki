@@ -2,10 +2,11 @@
 <img src="https://media.giphy.com/media/Qrq4FXsVNah4brAN8Z/giphy.gif" width="600" height="200" />
 
 # Description
-In this showcase you can play with a small world builder game made for the project INNO 261. This small demo shows mostly SD and some AI components. These will all be shown in this wiki page.
 
-# Specific things (Inleiding, context, decharge en bronnen (APA)) <- Need new title
-For this game, we did a lot of specific things that we will explain further in this part of the wiki.
+This showcase has been made by Floris Videler (floris.videler@student.hu.nl) and SHAWN voor, achternaam en email!. And we choose to work on a small world builder showcase. This because we think this shows both a lot of components of SD but also some of AI. In this showcase you can walk around in a flat area or a random generated terrain and place or delete blocks to your heart's content. Now this showcase is a sort of game, however this could also be a architects tool to help build and design houses! But for now it's a game to attract new students.
+
+# Features
+For this showcase we we added a lot of features which will be shown in this section and will be explained in more details.
 
 ## Perlin Noise
 **Connected issues:** [Basic world / map generation algorithm](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/10)
@@ -22,6 +23,7 @@ Now that we have a 2D map we need to make it a 3D terrain. We can do this by usi
 ![Perlin noise 3D terrain demo](https://florisvideler.nl/assets/images/inno/3dperlin.png)
 
 ## Playable area
+**Connected issues:** [Make the game playable in random generated terrain](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/66), [Make generated terrain on playing level](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/65)
 As you saw we have a 3D terrain, however we need it to be flat in the middle. This is the area where the player can build or play. As of now we carve out a square, however we did not yet smooth with out to make in fit in with the rest of the terrain. This will add a lot more life to the showcase.
 ![Terrain with playable area](https://florisvideler.nl/assets/images/inno/terrainwithflat.png)
 
@@ -40,8 +42,8 @@ To be able to snap objects together we had to add a function to the block so the
 ## [Delete an object with left-hand controller](../issues/26)
 After adding objects we wanted to make it possible to remove objects with left-hand controller. To do that we used the Raycaster method to get the object and remove it from the scene.
 
-
 # Known bugs and limitations
 - There is a bug that you can add an object underground in some places.
 - Explain this bug, that the left hand sometimes places a product and the right hand deletes a product.
-- The terrain is not smooth towards the middle.
+- The terrain is not smooth towards the middle. [Smooth playing area of random terrain](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/59)
+- The terrain is a random color.
