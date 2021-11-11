@@ -81,7 +81,8 @@ Seen on the picture above, to let the robot dodge an attack, we need to determin
 # Extern Files
 <a name="externfiles"/>
 
-Javascript & Html have difficulties with reading other files so we use a python file for this called Highscorepublisher.py
+Javascript & Html have difficulties with reading other files so we use a python file for this, called Highscorepublisher.py .
+
 
 # Bugs
 <a name="bugs"/>
