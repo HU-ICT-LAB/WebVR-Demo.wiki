@@ -30,7 +30,7 @@ Raycasting is a method of extending a line from an origin towards a direction to
 ## Add objects with right-hand controller
 To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called Raycaster to get the position of where the joystick faced and created a function to get the position from Raycaster and add an object in that position.
 
-![Adding objects](https://ibb.co/LvHYwTB)
+![Adding objects](https://postimg.cc/FYpW5Wng)
 
 ## Snap objects together
 To be able to snap objects together we had to add a function to the block so they can snap together. To do that we used the Raycaster method to get the position of the block and make a grid and add a block next to the other block or on top of the other block.
