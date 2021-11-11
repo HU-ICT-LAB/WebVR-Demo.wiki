@@ -1,4 +1,4 @@
-![Banner](https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif)
+![Banner](https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif =250x250 )
 
 # Field of View
 * [Description](#description)
