@@ -1,5 +1,5 @@
 The team 'INNO 261 excists out of seven 3rd year students of the HBO - ICT education from the 'Hogeschool Utrecht' (HU). We came together from different specialisations of ICT into a diverse projectgroup. This wiki is a product of the whole team. It goes into further detail about the context of the project, the client and our common goal and the technical details of the deliverables presented.
-First we tell something about the start of the project and how we ended up with the client for the current 'Virtual Reality' project.
+On this page we tell about the start of the project, our client, and the conditions of the project. On the index on the right side of the page you can navigate to the different  and how we ended up with the client for the current 'Virtual Reality' project.
 
 # Start of the project
 
