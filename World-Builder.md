@@ -23,15 +23,18 @@ Now that we have a 2D map we need to make it a 3D terrain. We can do this by usi
 As you saw we have a 3D terrain, however we need it to be flat in the middle. This is the area where the player can build or play. As of now we carve out a square, however we did not yet smooth with out to make in fit in with the rest of the terrain. This will add a lot more life to the showcase.
 ![Terrain with playable area](https://florisvideler.nl/assets/images/inno/terrainwithflat.png)
 
+## [Raycaster](https://aframe.io/docs/1.2.0/components/raycaster.html)
+Raycaster is a component that provides line-based intersection testing with a [Raycaster](https://en.wikipedia.org/wiki/Ray_casting).
+Raycasting is a method of extending a line from an origin towards a direction to check whether the line intersects with other entities. Using this method helped us to create the functions for add, snap and delete objects.
+
 ## Add objects with right-hand controller
- To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called Raycaster to get the position of where the joystick faced and created a function to get the position from Raycaster and add an object in that position.
+To be able to add objects to the world we had to add a function to the right-hand controller. To do that we used a method called Raycaster to get the position of where the joystick faced and created a function to get the position from Raycaster and add an object in that position.
 
 ## Snap objects together
- To be able to snap objects together we had to add a function to the block so they can snap together. To do that we used the Raycaster method to get the position of the block and make a grid and add a block next to the other block or on top of the other block.
-
+To be able to snap objects together we had to add a function to the block so they can snap together. To do that we used the Raycaster method to get the position of the block and make a grid and add a block next to the other block or on top of the other block.
 
 ## Delete an object with left-hand controller
- After adding objects we wanted to making it possible to remove objects with left hand controller. To do that we used the Raycaster method to get the object and remove it from the scene.
+After adding objects we wanted to make it possible to remove objects with left-hand controller. To do that we used the Raycaster method to get the object and remove it from the scene.
 
 
 # Known bugs and limitations
