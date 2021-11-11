@@ -82,7 +82,15 @@ Seen on the picture above, to let the robot dodge an attack, we need to determin
 <a name="externfiles"/>
 
 Javascript & Html have difficulties with reading other files so we use a python file for this, called Highscorepublisher.py .
+Python can open/read/write txt files. To read a big dictionary of values (in this case a entire leaderboard), it's not very efficient to read multiple lines of dictionary. Instead we use a JSON string which we can convert later to a dictionary. 
+To communicate the python file with javascript files and vicaversa, we use a mqtt client called Paho. To send messages to each other you need a broker and topics. A broker is a server with a IP and a port, which can be changed depending on the security level, where you can send your message temporarly to. They are a lot of free open source servers which you can use, I use broker.emqx.io . To send a message there are 2 parties, one receiver and one sender. The receiver, aka the subscriber, subscribes to a topic (with a while loop) and receives every message that is send. The sender, aka the publisher, publishes a message on a topic. If the python file is a publisher and the javascript file a subscriber, then they can communicate with each other. To make sure that our javascript file receives only the message when needed, we also need to have a request topic. The python file subscribes to the request topic and the javascripts publishes request messages. In the python code, it will on send the leaderboard message when the request topic message has been received, this will be further explained in the next paragraph.
 
+The python file consists of 5 functions and a client connector which connects it to the broker and its port.
+* on_publish: prints a check value if the data has been published
+* on_connect: if connected to the broker, then subscribe to the topics
+* updateleaderboard: changes the leaderboard txt with the new score input
+* getleaderboard: reads the leaderboard txt and returns it
+* on_message: determines which functions needs to be ran on the topic of the message
 
 # Bugs
 <a name="bugs"/>
