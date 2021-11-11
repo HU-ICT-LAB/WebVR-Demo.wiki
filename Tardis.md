@@ -73,6 +73,8 @@ Another method we implemented is a bit nauseating but makes you lose track of sp
 Every tick we calculate the difference of the current player position versus the last player position. This difference is than added onto the position of the camera rig that contains the camera in VR. Without any further calculations the player speed is now doubled.
 
 The difference we calculate can also be multiplied by our multiplier. This multiplier can be negative 0 or positive and signed. When the multiplier is 0 it means the player speed is not affected. If the value is negative the player is slowed down, and if the value is below -1 the player movement is reversed. If the value is above 0 the speed is accelerated where with speed 1 the speed of the player is doubled
+
+This speed can be controlled via a webpage. ```tardis-world/speed_controll.html```. This page has a slider that ranges from -400 to +400. This is way more then -1 and 1 but gives more precise control and the values will be converted to values suitable for movement multiplier before applying them (divide by 100).
 ![Tardis-world](https://cdn.discordapp.com/attachments/892410436081831986/908308521941098536/speed_slider.png)
 
 
