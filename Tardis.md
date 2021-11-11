@@ -1,16 +1,25 @@
 # Description
-The tardis game is a game with a linear story. It takes you through multiple locations while playing with perspectives and.
+<a name="description"/>
+The Tardis game is more of an experience than a game. We created an infinite world with multiple ways of moving around. The user can then experience the effects of these movement methods, are they nauseating or not, are they intuitive?
 
-
+![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/892410478570139710/907984855978110976/unknown.png)
 
 # TI-Representation
-During the game you have to solve a few TI related puzzles that utilize logic gates and PID controllers. These puzzles are controlled solved by using a Robot Arm. This robot arm is the URE3 of universal robotics. This robot arm is remotly controlled using the MQTT system. A esp8266 connects with the mqtt server and the robot. It then interprets the commands given my the MQTT server and then sends the right commands to the robot arm. 
+As TI representation, we plan to add a robot arm. This robot arm is specifically the URE3 by universal robots. The robot will be controlled from inside the VR game. We do this by using an ESP8266. This little microcontroller will connect with the MQTT server and receive commands over MQTT. It then interprets those commands and checks if they can be applied to the robot arm without trouble. If the ESP deems the command correct it will send a command to the robot arm over a socket connection. This command is a string that contains the desired movement in the form of code in the language URScript. URScript is a programing language made by Universal Robots specifically designed for their UR robot series.
 
-# Known bugs en beperkingen
-( Speaks for it self)
+# Environment
+## Infinite World
+To let the player lose sense of space we created a semi infinite world. The user can walk in any direction but wont be able to escape the forest. There are a few components that are needed to create this illusion:
+- Tree generator
+- Tree mover
 
-# Specific things (Inleiding, context, decharge en bronnen (APA)) <- Need new title
-For this game we did a lot of specific things that we will explain further in this part of the wiki.
+### Tree generator
+To create the forest we generate a square of trees. The location of these trees are based on the amount of trees spawned, each tree has the same distance between them on both the x and z axis.
+
+### Tree Mover
+As loading in too many objects will slow the program we came to a clever solution of getting an infinite forest. The player has a sort of rendering distance around him. If a tree is outside of this rendering distance we add the length of the rendering distance to the x or z position of the tree (depending on which side it is too far away) the tree then moves to the oposite side of the player and will end up inside the rendering field. This way the entire forest will move with the player as the player walks thru the world.
+
+To hide the moving of the trees we added a fog component to the scene. The fog is the same color as the background so when a tree spawns infront of the player the player wont notice. The tree just seems to be in the fog all along. 
 
 
 # Movement
@@ -44,18 +53,12 @@ Every tick we calculate the difference of the current player position versus the
 
 The difference we calculate can also be multiplied by our multiplier. This multiplier can be negative 0 or positive and signed. When the multiplier is 0 it means the player speed is not affected. If the value is negative the player is slowed down, and if the value is below -1 the player movement is reversed. If the value is above 0 the speed is accelerated where with speed 1 the speed of the player is doubled
 
-# Infinite World
-To let the player lose sense of space we created a semi infinite world. The user can walk in any direction but wont be able to escape the forest. There are a few components that are needed to create this illusion:
-- Tree generator
-- Tree mover
 
-## Tree generator
-To create the forest we generate a square of trees. The location of these trees are based on the amount of trees spawned, each tree has the same distance between them on both the x and z axis.
+# Bugs
+<a name="bugs"/>
 
-## Tree Mover
-As loading in too many objects will slow the program we came to a clever solution of getting an infinite forest. The player has a sort of rendering distance around him. If a tree is outside of this rendering distance we add the length of the rendering distance to the x or z position of the tree (depending on which side it is too far away) the tree then moves to the oposite side of the player and will end up inside the rendering field. This way the entire forest will move with the player as the player walks thru the world.
-
-To hide the moving of the trees we added a fog component to the scene. The fog is the same color as the background so when a tree spawns infront of the player the player wont notice. The tree just seems to be in the fog all along. 
+- The trees of the world are not collidable, which means you can walk through it.
+- The joystick movement does not allow you to move to the left or right, only forwards and backwards
 
 
 
