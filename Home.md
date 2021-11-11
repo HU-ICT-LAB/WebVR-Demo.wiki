@@ -1,5 +1,4 @@
-The team 'INNO 261 excists out of seven 3rd year students of the HBO - ICT education from the 'Hogeschool Utrecht' (HU). We came together from different specialisations of ICT into a diverse projectgroup. This wiki is a product of the whole team. It goes into further detail about the context of the project, the client and our common goal and the technical details of the deliverables presented.
-On this page we tell about the start of the project, our client, and the conditions of the project. On the index on the right side of the page you can navigate to the different pages where more details of the project will be provided.
+The 'Projectgroup 261 - Virtual Reality' excists out of seven 3rd year students of the HBO - ICT education from the 'Hogeschool Utrecht' (HU). We came together from different specialisations of ICT into a diverse projectgroup for the first half of the academic year 2021 - 2022. On this page we tell about the start of the project, our client, the way we work and the conditions of the project. On the index on the right side of the page you can navigate to the different pages where more details of the project will be provided.
 
 # Start of the project
 
@@ -7,16 +6,26 @@ Initially we started our project at the Dutch Minestry of Defence. It should con
 
 # Context of the project
 In this chapter we go into further details about the context of the assignment, the client and conditions of the project.
+
 ### Hogeschool Utrecht
-The HU is a university of applied science wich focuses on offering a wide range of studies within the 'hoger beroeps onderwijs' (hbo). The vision as shown on the website of the HU states; "De Hogeschool Utrecht wil een belangrijke bijdrage leveren aan de kwaliteit van (samen)leven in onze stedelijke omgeving (Hogeschool Utrecht, 2021)". This translates freely to "The HU wants to make an important contribution to the quality of living in our urban environment". The customers of the HU are (future)students who would like to get educated and get a degree in a certain field. Our client is Alex Jongman. He is a teacher at the specialization 'Software Development' for the Institute for ICT at the Hogeschool Utrecht. He is stationed in the 'inspiratielab'; HL15 at room 4.062.
+The HU is a university of applied science wich focuses on offering a wide range of studies within the 'hoger beroeps onderwijs' (hbo). The vision as shown on the website of the HU states; "De Hogeschool Utrecht wil een belangrijke bijdrage leveren aan de kwaliteit van (samen)leven in onze stedelijke omgeving (Hogeschool Utrecht, 2021)". This translates freely to "The HU wants to make an important contribution to the quality of living in our urban environment". The customers of the HU are (future)students who would like to get educated and get a degree in a certain field. 
 
 ### Open house
 The HU organises a number of 'open house' days for future students. The main goal of those events is to inform the new students about what the different educations have to offer. Except the different educations it also gives information about the possible specializations to follow. To prevent students from dropping out in the first year, wich currently is still a formidable percentage, the HU tries to invest in the quality of their open house days.
 One way of achieving that goal for the Institute of ICT is to show different 'student-projects', like our Virtual Reality project and a project about 'laser robots'.
 
-We are also in contact with the organizer of the HU open day. This is Marlies Wiegerink. She is Coordinator 'Education Logistics' at the Institute for ICT. She is our point of contact for everything related to the open house day and can be reached via Marlies.wiegerink@hu.nl. As a project group we work together for Hogeschool Utrecht and can use all the facilities that the client has to offer. We work in parallel with the 'Laser Robots' project group led by Bas van Oosterum (bas.vanoosterum@student.hu.nl). That project group has the same client and has also been given the same assignment. We keep in touch to coordinate our stories/presentations in preparation for the online open day. 
+### Stakeholders
+We are also in contact with the organizer of the HU open day; Marlies Wiegerink. She is Coordinator 'Education Logistics' at the Institute for ICT. She is our point of contact for everything related to the open house day and can be reached via Marlies.wiegerink@hu.nl. 
+As a project group we work together for Hogeschool Utrecht and can use all the facilities that the client has to offer. We work in parallel with the 'Laser Robots' project group led by Bas van Oosterum (bas.vanoosterum@student.hu.nl). That project group has the same client and has also works to the same goal. 
+Our client is Alex Jongman. He is a teacher at the specialization 'Software Development' for the Institute for ICT at the Hogeschool Utrecht. He is stationed in his 'inspirationlab' at the Heidelberglaan 15 (HL) at room 4.062. he can be reached via alex.jongman@hu.nl
+The last of our stakeholders in this project is Sam Leewis. He is the coördinator of all the student-projects and makes sure all the conditions are met, both by the client as the projectgroup. He played an important role at the start of our current 'VR' project.
 
 
+The innovation plan is a variant of the Action Plan. The first three chapters are identical. After that, less attention is paid to what will be delivered, but especially the Scrum process is described afterwards.
+The innovation plan clearly indicates the individual role of the student within the project.
+The innovation plan must provide a good picture of the planned execution of the assignment for all parties involved and must be understandable and assessable by the HU teacher who does have general ICT knowledge but has no knowledge of the organization and the specific context of the assignment. in the organization.
+In the assignment, something is often delivered in the form of a prototype, proof of concept or minimal viable product. This article (Links to an External Site.) explains the differences between the above. This again saves a confusion of tongues.
+A number of things below have already been described in the assignment that was submitted, these can now be worked out in more detail. We recommend using the structure below for the innovation plan.
 
 
 
