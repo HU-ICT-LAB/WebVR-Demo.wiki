@@ -1,5 +1,5 @@
-![Banner](https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif =250x250 )
-- `![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png =250x250)`
+![Banner](https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif)
+<img src="https://media.giphy.com/media/hb7eS1Tpml0f5sAyr8/giphy.gif" width="48">
 
 # Field of View
 * [Description](#description)
