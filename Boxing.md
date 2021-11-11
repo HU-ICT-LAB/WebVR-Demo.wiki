@@ -120,6 +120,8 @@ To check if the opponent is in the trajectories path we first need to get the po
 
 Now that we know the coordinates of the opponent we can filter the array with coordinates to only have coordinates that are inside of the opponents coordinates. This is done using the checkIfGonnaHit() function. This function runs through every item in the array, checks if the x, y and z coordinates are inside the opponent and returns these items.
 
+If the expected value is gonna hit in the robot, then the robot is gonna calculate how much he needs to dodge. This is done with the middlepoint of the robot. If the expected point is close to the middlepoint, the bot moves more then when it's further from the middlepoint. Also the robot will dodge the opposite direction of the expected point.
+
 # Extern Files
 **Connected Issues:** [Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49) & [Scoring System](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
 
