@@ -1,4 +1,6 @@
 
+_We, David and Daan, are Technical Information Engineering Students on the Utrecht University of Applied sciences (HU for short). With this minigame we want to introduce you to the world of TI. TI is a specialization of the ICT Institute. In TI you work close to the hardware, learn how to program hardware without an operating system, solve difficult coding problems, write efficient code and much more. It is a great study and we would love to recruit young and new engineers. This little game addresses a few of the learning points above, we use smart code for the VR world, we interface with hardware without an OS and use a lightweight internet communication protocol often used in IOT devices._
+
 <img src="https://media.giphy.com/media/GsZLFCETAC3xw93Dtn/giphy.gif" width="600" height="200" />
 
 # Field of View
