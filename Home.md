@@ -92,3 +92,6 @@ Navigate to ```https://<<local ip>>:8000/``` on your vr headset
 
 step 5:
 Enjoy
+
+## Deployment diagram
+![DeploymentDiagram](https://cdn.discordapp.com/attachments/892410215109132293/908376181810806804/deploment_diagram.drawio.png)
