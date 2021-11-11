@@ -48,7 +48,7 @@ Run the main file aka index.html, in the html ide or chrome. This main file can 
 The scoreboard consists of 9 invidualy objects. 5 of them are blocks/boxes, which represents the construction itself, 1 is a unimportant decorative Circle, and the other 3 are text entities: score, timer, highscores. 
 * The **score** has no function within itself, but can be called up during a use of a hit component to increase its value with 1 (for each hit). 
 * The **timer** does has a function within itself. This function, timerdown, runs always and decreases it's value every second by 1, until it reaches zero. Then it wil call the score to put its value within the highscoreboard
-* The **highscores** also has function within. This function, sethighscore, will be called once after the object has been placed in the world (automatically of course). This function/script will subcribe on a topic to receive every message with that topic within, in the code this topic is: "hbo_ict_vr_game_score" and will publish a empty ({0}) message on the topic: 'request_scoretopic'. Now this function will continue only when it has a message received from his subscribed topic: "hbo_ict_vr_game_score". If another (python) file, called highscorepublisher.py, is ran during this time, the file will simply receive the published empty message and send/publish a leaderboard string message on the "hbo_ict_vr_game_score" topic (more information on the !extern files! section), which our sethighscore function receives and uses to update the highscoretext value.
+* The **highscores** also has function within. This function, sethighscore, will be called once after the object has been placed in the world (automatically of course). This function/script will subcribe on a topic to receive every message with that topic within, in the code this topic is: "hbo_ict_vr_game_score" and will publish a empty ({0}) message on the topic: 'request_scoretopic'. Now this function will continue only when it has a message received from his subscribed topic: "hbo_ict_vr_game_score". If another (python) file, called highscorepublisher.py, is ran during this time, the file will simply receive the published empty message and send/publish a leaderboard string message on the "hbo_ict_vr_game_score" topic (more information on the [Extern Files(#externfiles) section), which our sethighscore function receives and uses to update the highscoretext value.
 
 ## Sky
 <a name="sky"/>
@@ -80,6 +80,7 @@ Seen on the picture above, to let the robot dodge an attack, we need to determin
 
 # Extern Files
 <a name="externfiles"/>
+
 
 
 # Bugs
