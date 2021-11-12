@@ -1,6 +1,32 @@
 # Global Functionalities
 In the project we also have some functionalities which each game can use. These functionalities can be found in the top level scripts folder. On this page we will describe these functionalities.
 
+
+## Deployment 
+To run our project there are two things you need:
+- active internet connection on the headset and pc
+- connection to local area network on the headset and pc
+- python
+
+step 1:
+Clone our project to your computer using git
+
+step 2:
+Find the local ip adress of your computer
+
+step 3:
+run ```python server.py``` from the main directory
+
+step 4:
+Navigate to ```https://<<local ip>>:8000/``` on your vr headset
+
+step 5:
+Enjoy
+
+## Deployment diagram
+![DeploymentDiagram](https://cdn.discordapp.com/attachments/892410215109132293/908376181810806804/deploment_diagram.drawio.png)
+
+
 ## Camera Rig
 In VR we are not allowed to move the camera entity around. As this entity is controlled by the headset it does not allow you to control it with code. to solve this problem we use an camera rig. A camera rig is an entity that encapsulates the headset and controllers. We can then programmatically change the position of the camera rig. As the camera and controllers move relative to the rig, they will also move thru the world if we move the rig. 
 
