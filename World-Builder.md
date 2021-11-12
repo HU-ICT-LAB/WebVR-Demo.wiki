@@ -51,6 +51,6 @@ After adding objects we wanted to make it possible to remove objects with left-h
 
 # Known bugs and limitations
 - There is a bug that you can add an object underground in some places.
-- Explain this bug, that the left hand sometimes places a product and the right hand deletes a product.
+- Sometimes the controllers get switched up. The right controller than also deletes a block before placing one and same goes for the left controller.
 - The terrain is not smooth towards the middle. [Smooth playing area of random terrain](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/59)
 - The terrain is a random color.
