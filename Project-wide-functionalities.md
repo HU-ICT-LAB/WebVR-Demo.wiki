@@ -8,12 +8,13 @@ Using a camera rig also makes it easier to write components that use the headset
 
 ## MQTT
 
+
 To enable communication between multiple devices we make use of the MQTT protocol. The MQTT protocol is a lightweight communication protocol based on TCP but can be implemented on many forms of data transportation.<br>
-Our MQTT client is based on 2 Javascript files:
+Our MQTT client is based on 2 JavaScript files:
 -	scripts/browserMqtt.js
 -	scripts/mqtt_client.js
 
-browserMqtt.js is the library that allows us to create websocket MQTT connections. In mqtt_client.js we initialize our MQTT client and connect to the MQTT broker. This file also defines some functions that add some helpful abilities to the client.
+browserMqtt.js is the library that allows us to create websocket MQTT connections. browserMqtt.js is a browserified version of the [MQTT](https://github.com/mqttjs/MQTT.js#readme) library that can be used by NODE.js. In mqtt_client.js we initialize our MQTT client and connect to the MQTT broker. This file also defines some functions that add some helpful abilities to the client.
 The client connects with the following MQTT broker: <br><br>
 host: wss://broker.emqx.io<br>
 port: 8084 <br><br>
