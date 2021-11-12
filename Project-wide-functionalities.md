@@ -1,6 +1,11 @@
 # Global Functionalities
 In the project we also have some functionalities which each game can use. These functionalities can be found in the top level scripts folder. On this page we will describe these functionalities.
 
+## Camera Rig
+In VR we are not allowed to move the camera entity around. As this entity is controlled by the headset it does not allow you to control it with code. to solve this problem we use an camera rig. A camera rig is an entity that encapsulates the headset and controllers. We can then programmatically change the position of the camera rig. As the camera and controllers move relative to the rig, they will also move thru the world if we move the rig. 
+
+Using a camera rig also makes it easier to write components that use the headset and controllers. You can attach the component to the camera rig to have control over the rig, controllers and headset.
+
 ## MQTT
 
 To enable communication between multiple devices we make use of the MQTT protocol. The MQTT protocol is a lightweight communication protocol based on TCP but can be implemented on many forms of data transportation.<br>
