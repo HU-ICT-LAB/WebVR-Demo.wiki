@@ -33,16 +33,7 @@ For a nice visualization of the player in the game we created a digital clone. T
 
 These values are recieved by the visualiser. The visualiser is a simple A-Frame scene with 3 cubes. 2 cubes represent the controllers and one cube represents the headset. These cubes move in the scene just like the player moves in real life, the controllers and headset match the positions and rotations of the cubes.  
 
-# Collision and Physics
+# Physics
 
-
-|Ammo-type| discription |
-|--|--|
-| 1 |[Description] |
-| 2 |[Interface]|
-| 3 |[Research]|
-| 4 |[UML Diagrams] |
-| 5 |[Unit tests] |
-| 6 |[Development log] |
-
+The way we implement physics is through the library (https://github.com/n5ro/aframe-physics-system)[aframe-physics-system]
 
