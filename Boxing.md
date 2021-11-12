@@ -90,7 +90,7 @@ As said above, our algorithm works by getting two positions and making a traject
 ## Obtaining coordinates from controllers
 **Connected [User Story](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/15) and [Branch](https://github.com/HU-ICT-LAB/WebVR-Demo/tree/ai-game-hand-positions).**
 
-To get two positions we need coordinates from the hands. This is done using the getPositions(element) function. The function needs one input and that is the rig. Then the controllers and headset are called. The position of the rig, the controllers, and the headset is called and these positions are summed up with the rig to get the right positions. These positions are converted to the right format and returned in an array.
+To get two positions we need coordinates from the hands. This is done using the getPositions(element) function. The function needs one input and that is the rig. Then the controllers and headset are called. The position of the rig, the controllers, and the headset is called and these positions are summed up with the rig to get the right positions ([source](https://stackoverflow.com/questions/42488048/how-can-i-sum-properties-from-two-objects)). These positions are converted to the right format and returned in an array.
 
 This block code below is how your rig setup should look like.
 ```
@@ -111,7 +111,7 @@ The next thing to add was a delay that shows the coordinates every so often, for
 
 Now we can obtain the hand positions, we could calculate the trajectory. How we did this is by calculating the difference between the two coordinates and dividing that by 10 to get small steps. These steps are added to the first measured position of the hand until it reached a length of 1 meter. 
 
-To better understand what is done we have an array with only the first measured position of the hand. Then we take the last coordinate of the array and add the step to it and append that to the array until the difference between the first measured position and the last coordinate of the array is larger than 1 meter. Now we have an array with steps.
+To better understand what is done we have an array with only the first measured position of the hand. Then we take the last coordinate of the array and add the step to it and append that to the array until the difference ([source](https://stackoverflow.com/questions/3156765/javascript-function-to-get-the-difference-between-two-numbers/3156794)) between the first measured position and the last coordinate of the array is larger than 1 meter. Now we have an array with steps.
 
 ## Check if opponent is in the trajectory
 **Connected [Issue](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/91).**
