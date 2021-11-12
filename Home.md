@@ -25,7 +25,9 @@ The last of our stakeholders in this project is Sam Leewis. He is the coördinat
 Our client Alex left us quite free in regards to the objective for the 'Virtual Reality' project. He indicated that it's important for Hogeschool Utrecht to be able to show a few projects during open days. This in order to give future students a good insight on what students at the Faculty of ICT do during a project. This means that we were given a lot of space to come up with a project within VR to develop ourselves. At the start of the project it was indicated that it would be a real 'agile' project, without a clearly defined 'definition of done'. This was in line of what to expect from both parties.
 
 
-
+### Conditions
+It has been agreed with the client to start working via Github. We have both programming and the scrum board on Github. Our client has created our own 'repository' which falls under the [Github of the HU](https://github.com/HU-ICT-LAB/WebVR-Demo). The client has indicated that we have to work with A-frame. This is a framework that provides access to the VR goggles. However, this requires the necessary research to be able to work with this properly.
+In addition to working in github, we have agreed with our 'agile coach' Peter to keep in touch about once a week, via email or a live meeting about the progress of our project and the implementation of the project roles and scrum in general.
 
 
 # File Structure
