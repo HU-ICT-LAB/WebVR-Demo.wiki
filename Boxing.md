@@ -128,6 +128,7 @@ If the expected value is gonna hit in the robot, then the robot is gonna calcula
 
 # Extern Files
 **Connected Issues:** [Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49) & [Scoring System](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
+
 **Connected Issues:**[Mqtt client tutorial](http://www.steves-internet-guide.com/publishing-messages-mqtt-client/)
 
 <a name="externfiles"/>
