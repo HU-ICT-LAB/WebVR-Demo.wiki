@@ -165,9 +165,9 @@ The python file consists of 5 functions and a client connector which connects it
 
 
 ## Commands & AI-Movement
-* **V1:** _29-10-21_ Component that can move an entity on command.
-* **V2:** _1-11-21_ Component that shows the real-time coordinates of the VR gear.
-* **V3:** _2-11-21_ Component that shows the coordinates of the VR gear every 0.5 seconds.
-* **V4:** _7-11-21_ Component that can calculate the trajectory.
-* **V5:** _10-11-21_ Check if the opponent is in the trajectories path.
-* **V6:** _10-11-21_ Opponent moves away from the trajectory.
+* **V1:** _29-10-21_ Added component that can move an entity on command.
+* **V2:** _1-11-21_ Added component that shows the real-time coordinates of the VR gear.
+* **V3:** _2-11-21_ Added component that shows the coordinates of the VR gear every 0.5 seconds.
+* **V4:** _7-11-21_ Added component that can calculate the trajectory.
+* **V5:** _10-11-21_ Added check if the opponent is in the trajectories path.
+* **V6:** _10-11-21_ Added that the opponent moves away from the trajectory.
