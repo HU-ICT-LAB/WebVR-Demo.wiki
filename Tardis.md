@@ -21,7 +21,7 @@ The Tardis game is more of an experience than a game. We created an infinite wor
 ![Tardis-world](https://cdn.discordapp.com/attachments/892410436081831986/908307838407942144/tardis_world.png)
 
 # TI-Representation
-As TI representation, we plan to add a robot arm. This robot arm is specifically the URE3 by universal robots. The robot will be controlled from inside the VR game. We do this by using an ESP8266. This little microcontroller will connect with the MQTT server and receive commands over MQTT. It then interprets those commands and checks if they can be applied to the robot arm without trouble. If the ESP deems the command correct it will send a command to the robot arm over a socket connection. This command is a string that contains the desired movement in the form of code in the language URScript. URScript is a programing language made by Universal Robots specifically designed for their UR robot series.
+As TI representation, we plan to add a robot arm. This robot arm is specifically the URE3 by universal robots. The robot will be controlled from inside the VR game. We do this by using an ESP8266. This little microcontroller will connect with the MQTT server and receive commands over MQTT. It then interprets those commands and checks if they can be applied to the robot arm without trouble. If the ESP deems the command correct it will send a command to the robot arm over a socket connection. This command is a string that contains the desired movement in the form of code in the language [URScript](https://s3-eu-west-1.amazonaws.com/ur-support-site/32554/scriptManual-3.5.4.pdf). URScript is a programing language made by Universal Robots specifically designed for their UR robot series.
 
 # Environment
 <a name="Enviroment"/>
@@ -89,6 +89,12 @@ This speed can be controlled via a webpage. ```tardis-world/speed_controll.html`
 - The trees of the world are not collidable, which means you can walk through it.
 - The joystick movement does not allow you to move to the left or right, only forwards and backwards
 - the world is not actually infinite as the sky box stops after a certain distance, this breaks the immersion
+
+# Sources
+
+- [A-frame docs](https://aframe.io/docs/1.2.0/introduction/)
+- [URScript](https://s3-eu-west-1.amazonaws.com/ur-support-site/32554/scriptManual-3.5.4.pdf)
+- [Sliders](https://www.w3schools.com/howto/howto_js_rangeslider.asp)
 
 
 
