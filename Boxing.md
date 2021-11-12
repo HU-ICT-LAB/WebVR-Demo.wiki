@@ -48,6 +48,7 @@ Run the main file aka index.html, in the html ide or chrome. This main file can 
 <a name="scoreboard"/>
 
 **Connected Issues:** [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25) & [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14) 
+**Connected Sources:** [Learn A-frame](https://www.youtube.com/playlist?list=PL8MkBHej75fJD-HveDzm4xKrciC5VfYuV), [Controllers](https://aframe.io/docs/1.2.0/introduction/interactions-and-controllers.html),  [scorecounter](https://stackoverflow.com/questions/48216250/implementing-a-score-counter-in-a-frame) & [Timer](https://stackoverflow.com/questions/26271084/javascript-display-incrementing-number-every-second)
 
 ## Scoreboard
 The scoreboard consists of 9 invidualy objects. 5 of them are blocks/boxes, which represents the construction itself, 1 is a unimportant decorative Circle, and the other 3 are text entities: score, timer, highscores. 
@@ -68,7 +69,8 @@ The arena is 1 yellow hollow cylinder that moves up with a position animation
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
 # Hitting and Moving
-**Connected Issues:** [Add scoring system ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47) & [Learning Receiving Data From VR sensors](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
+ [Add scoring system ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47) & [Learning Receiving Data From VR sensors](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
+**Connected Sources:** [Box Collider](https://www.npmjs.com/package/aframe-aabb-collider-component),
 
 <a name="hit"/>
 
@@ -124,6 +126,7 @@ If the expected value is gonna hit in the robot, then the robot is gonna calcula
 
 # Extern Files
 **Connected Issues:** [Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49) & [Scoring System](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
+**Connected Issues:**[Mqtt client tutorial](http://www.steves-internet-guide.com/publishing-messages-mqtt-client/)
 
 <a name="externfiles"/>
 
