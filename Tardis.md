@@ -37,9 +37,9 @@ To let the player lose sense of space we created a semi infinite world. The user
 To create the forest we generate a square of trees. The location of these trees are based on the amount of trees spawned, each tree has the same distance between them on both the x and z axis.
 
 ### Tree Mover
-As loading in too many objects will slow the program we came to a clever solution of getting an infinite forest. The player has a sort of rendering distance around him. If a tree is outside of this rendering distance we add the length of the rendering distance to the x or z position of the tree (depending on which side it is too far away) the tree then moves to the oposite side of the player and will end up inside the rendering field. This way the entire forest will move with the player as the player walks thru the world.
+As loading in too many objects will slow the program we came to a clever solution of getting an infinite forest. The player has a sort of rendering distance around him. If a tree is outside of this rendering distance we add the length of the rendering distance to the x or z position of the tree (depending on which side it is too far away) the tree then moves to the opposite side of the player and will end up inside the rendering field. This way the entire forest will move with the player as the player walks thru the world.
 
-To hide the moving of the trees we added a fog component to the scene. The fog is the same color as the background so when a tree spawns infront of the player the player wont notice. The tree just seems to be in the fog all along. 
+To hide the moving of the trees we added a fog component to the scene. The fog is the same color as the background so when a tree spawns in front of the player the player wont notice. The tree just seems to be in the fog all along. 
 
 
 # Movement
@@ -95,6 +95,8 @@ This speed can be controlled via a webpage. ```tardis-world/speed_controll.html`
 - [A-frame docs](https://aframe.io/docs/1.2.0/introduction/)
 - [URScript](https://s3-eu-west-1.amazonaws.com/ur-support-site/32554/scriptManual-3.5.4.pdf)
 - [Sliders](https://www.w3schools.com/howto/howto_js_rangeslider.asp)
+- [House Model](https://www.turbosquid.com/3d-models/cartoon-wood-house-3d-model-1660074)
+- [Tree Model](https://sketchfab.com/3d-models/low-poly-trees-51cae4a194344e8bbfbd0a4cff205f76)
 
 
 
