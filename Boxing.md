@@ -47,7 +47,8 @@ Run the main file aka index.html, in the html ide or chrome. This main file can 
 # Environment
 <a name="scoreboard"/>
 
-**Connected Issues:** [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25) & [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14) 
+**Connected Issues:** [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25) & [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14)
+ 
 **Connected Sources:** [Learn A-frame](https://www.youtube.com/playlist?list=PL8MkBHej75fJD-HveDzm4xKrciC5VfYuV), [Controllers](https://aframe.io/docs/1.2.0/introduction/interactions-and-controllers.html),  [scorecounter](https://stackoverflow.com/questions/48216250/implementing-a-score-counter-in-a-frame) & [Timer](https://stackoverflow.com/questions/26271084/javascript-display-incrementing-number-every-second)
 
 ## Scoreboard
@@ -69,7 +70,8 @@ The arena is 1 yellow hollow cylinder that moves up with a position animation
 The Floor is a simple carpet texture called up with #floor from the assets, where it's loaded in from the textures folder.
 
 # Hitting and Moving
- [Add scoring system ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47) & [Learning Receiving Data From VR sensors](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
+**Connected Sources:** [Add scoring system ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47) & [Learning Receiving Data From VR sensors](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/17)
+
 **Connected Sources:** [Box Collider](https://www.npmjs.com/package/aframe-aabb-collider-component),
 
 <a name="hit"/>
