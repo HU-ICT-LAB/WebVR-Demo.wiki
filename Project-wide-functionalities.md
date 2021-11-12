@@ -36,5 +36,19 @@ These values are recieved by the visualiser. The visualiser is a simple A-Frame 
 
 # Physics
 
-The way we implement physics is through the library [aframe-physics-system](https://github.com/n5ro/aframe-physics-system), this library uses a JavaScript called [Ammo Driver](https://github.com/n5ro/aframe-physics-system/blob/master/AmmoDriver.md). This driver makes it easy to assign physics to scenes, objects and the player itself. 
+The way we implement physics is through the library [aframe-physics-system](https://github.com/n5ro/aframe-physics-system), this library uses a JavaScript called [Ammo Driver](https://github.com/n5ro/aframe-physics-system/blob/master/AmmoDriver.md). This driver makes it easy to assign physics to scenes, objects and the player itself. Every object is required to have an ammo-body, this means that the object gets assigned to a certain category, here are the 3 ammo-body types:
+
+- Static: A fixed-position object. Other bodies may collide with static bodies, but static bodies themselves are unaffected by gravity and collisions. These bodies should typically not be moved after initialization as they cannot impart forces on dynamic bodies.
+- Dynamic: A freely-moving object. Dynamic bodies have mass, collide with other bodies, bounce or slow during collisions, and fall if gravity is enabled.
+- Kinematic: Like a static body, except that they can be moved via updating the position of the entity. Unlike a static body, they impart forces on dynamic bodies when moved. Useful for animated or remote (networked) objects.
+
+The second thing to do is to assign the object to a certain shape, this will become the colliding hitbox for the given object. There are 5 different primitive ammo-shapes:
+
+- Box
+- Cylinder
+- Sphere
+- Capsule
+- Cone
+
+We currently don't need any other shapes for hitboxes, but there are ways to make a perfect hitbox for 3D models in the Ammo driver such as the shape "hull". As long as both the shape and body type are assigned to an object, the gravity will be automated to the object by including the script in the scene. The player itself needs an ammo-body type and ammo-shape. We use the cylinder shape to produce collision with other objects, this shape made the most sense on our eyes. Here is an [example](https://github.com/HU-ICT-LAB/WebVR-Demo/blob/feature-collision/collision/compound_07.html) of how to use the Ammo driver.
 
