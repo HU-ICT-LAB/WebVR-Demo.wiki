@@ -35,5 +35,5 @@ These values are recieved by the visualiser. The visualiser is a simple A-Frame 
 
 # Physics
 
-The way we implement physics is through the library (https://github.com/n5ro/aframe-physics-system)[aframe-physics-system]
+The way we implement physics is through the library [aframe-physics-system](https://github.com/n5ro/aframe-physics-system), this library uses a JavaScript called [Ammo Driver](https://github.com/n5ro/aframe-physics-system/blob/master/AmmoDriver.md). This driver makes it easy to assign physics to scenes, objects and the player itself. 
 
