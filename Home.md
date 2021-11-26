@@ -30,6 +30,11 @@ It has been agreed with the client to start working via Github. We have both pro
 In addition to working in github, we have agreed with our 'agile coach' Peter to keep in touch about once a week, via email or a live meeting about the progress of our project and the implementation of the project roles and scrum in general.
 
 
+#Scrum
+The team works all agile. This means we work in a way where the endgoal of the project is not set specifically from the start. This way we are very flexible (agile) on what we are going to deliver. This is communicated with our client at the start of every sprint. On these meetings we show him what our planning of the upcoming sprint is and what we have delivered so much. 
+
+ Per sprint we work on the selected user stories, wich are divided into tasks. We keep track of our progress on Github
+
 # File Structure
 ```
 WebVR-Demo:
