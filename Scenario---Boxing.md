@@ -155,7 +155,6 @@ The python file consists of 5 functions and a client connector which connects it
 # Limitations
 <a name="Limitations"/>
 
-- The trajectory component only uses the right hand, meaning the component only calculates the trajectory of the right hand and the opponent only moves when you punch with your right hand.
 - The time between checking the position of the hand is (hardcoded) set to 0.5 seconds but eventually want to make it so you could give it as input of the component.
 
 
