@@ -1,4 +1,4 @@
-1.Introduction
+## Introduction
 In this VR project we wanted to add a robot arm to our game. This will give the project a link from the virtual world to the real world with real hardware, which grants a more exciting experience for the upcoming students that want to study IT on the Hogeschool Utrecht. Our project is evolved around giving new students an introduction to each major of the IT study. One of the majors is TI, this involves lots of programming with hardware and sensors, so the robot arm would be a perfect fit and representation for TI. 
 
 The robot arm that will be used is the UR3. UR stands for Universal_robots, it is a Danish manufacturer of smaller flexible industrial collaborative robot arms. UR has a series of different robots going from UR3 to UR10, where the UR3 is the smallest robot arm:
