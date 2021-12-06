@@ -11,6 +11,7 @@ The robot arm is made out of 7 different parts, to start of with the base(1), th
 There are several ways to control the robot, first and foremost with its own control panel. The arm gets delivered with a control panel, this panel makes it able to manually control it, or to run a script on the robot. It's a device that directs the sensors and servo's inside the robot and can communicate with external software. Running scripts will be managed by the control panel. Those scripts have to be send via internet, the robot has an ip adres to send commands and scripts to from external software. A simple script made specificly for the UR robot is UR Script, a selfmade programming language to control the arm. Another way to control the arm is through ROS, the Robot Operating System. It is an operating system that supports all kinds of robots and offers a lot of possibilities. 
 
 ## UR Script
-[UR Script manual](https://s3-eu-west-1.amazonaws.com/ur-support-site/61791/scriptManual.pdf) 
+UR Script is a programming language for the UR robot series. The language is based on Python so most syntax is quite similar. Most of the UR Script usage is through the built-in functions linked in the [UR Script manual](https://s3-eu-west-1.amazonaws.com/ur-support-site/61791/scriptManual.pdf). All the functions have a small description on what they should do. This is one of the ways to build a script. For more comprehensive tasks and data reading this way of making scripts works, but it will cost alot of time to program it yourself. There are also not a lot of UR Scripts out on the internet since most companies that use the UR robot will use pre-made software. 
+
 ## ROS
 
