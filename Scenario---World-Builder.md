@@ -14,18 +14,18 @@ We wanted to generate a random terrain, this because else all the worlds would l
 
 After struggling for a while getting the algorithm to work in JavaScript, we got a 2D demo working. You can see this in the image below 
 
-![Perlin noise 2D demo](https://florisvideler.nl/assets/images/inno/perlin.png)
+![Perlin noise 2D demo](https://i.ibb.co/BfHYMvf/perlin.png)
 
 ## Terrain generation
 **Connected issues:** [Map / world generation algoritme implementeren in A frame](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/11)<br>
 Now that we have a 2D map we need to make it a 3D terrain. We can do this by using the 2D map as a height map to create a 3D model. This turned out harder than expected. The plan was to create a plane and edit the vertices as shown on this page [A-frame geometry](https://aframe.io/docs/1.2.0/components/geometry.html). However this wasn't possible anymore, the underlying 3D rendered [Three.js](https://threejs.org/) changed the way vertices can be changed on a plane. This had mostly to do with performance, you can only edit the [buffer](https://github.com/mrdoob/three.js/issues/1717). After getting the hang of this we were able to generate a 3D terrain.
 
-![Perlin noise 3D terrain demo](https://florisvideler.nl/assets/images/inno/3dperlin.png)
+![Perlin noise 3D terrain demo](https://i.ibb.co/kmZBv9M/3dperlin.png)
 
 ## Playable area
 **Connected issues:** [Make the game playable in random generated terrain](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/66), [Make generated terrain on playing level](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/65)<br>
 As you saw we have a 3D terrain, however we need it to be flat in the middle. This is the area where the player can build or play. As of now we carve out a square, however we did not yet smooth with out to make in fit in with the rest of the terrain. This will add a lot more life to the showcase.
-![Terrain with playable area](https://florisvideler.nl/assets/images/inno/terrainwithflat.png)
+![Terrain with playable area](https://i.ibb.co/zJ17Cs7/terrainwithflat.png)
 
 ## Raycaster
 Raycaster is a component that provides line-based intersection testing with a [Raycaster](https://en.wikipedia.org/wiki/Ray_casting).
