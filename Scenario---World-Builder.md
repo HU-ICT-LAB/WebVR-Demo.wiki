@@ -23,9 +23,11 @@ Now that we have a 2D map we need to make it a 3D terrain. We can do this by usi
 ![Perlin noise 3D terrain demo](https://i.ibb.co/kmZBv9M/3dperlin.png)
 
 ## Playable area
-**Connected issues:** [Make the game playable in random generated terrain](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/66), [Make generated terrain on playing level](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/65)<br>
-As you saw we have a 3D terrain, however we need it to be flat in the middle. This is the area where the player can build or play. As of now we carve out a square, however we did not yet smooth with out to make in fit in with the rest of the terrain. This will add a lot more life to the showcase.
+**Connected issues:** [Make the game playable in random generated terrain](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/66), [Make generated terrain on playing level](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/65), [Smooth playing area of random terrain](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/59)<br>
+As you saw we have a 3D terrain, however we need it to be flat in the middle. This is the area where the player can build or play. As of now we carve out a square. This will add a lot more life to the showcase.
 ![Terrain with playable area](https://i.ibb.co/zJ17Cs7/terrainwithflat.png)
+
+Smoothing a 3d terrain only in a specific area was harder than expected. There is a first version of terrain smoothing around the playable area. INSERT PICTURE HERE
 
 ## Raycaster
 Raycaster is a component that provides line-based intersection testing with a [Raycaster](https://en.wikipedia.org/wiki/Ray_casting).
