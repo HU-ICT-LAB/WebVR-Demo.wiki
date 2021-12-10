@@ -27,7 +27,7 @@ Now that we have a 2D map we need to make it a 3D terrain. We can do this by usi
 As you saw we have a 3D terrain, however we need it to be flat in the middle. This is the area where the player can build or play. As of now we carve out a square. This will add a lot more life to the showcase.
 ![Terrain with playable area](https://i.ibb.co/zJ17Cs7/terrainwithflat.png)
 
-Smoothing a 3d terrain only in a specific area was harder than expected. There is a first version of terrain smoothing around the playable area. INSERT PICTURE HERE EN VERTEL OVER HOE DE SMOOTHING IS GEDAAN.
+Smoothing a 3d terrain only in a specific area was harder than expected. There is a first version of terrain smoothing around the playable area. We smooth the terrain by looking at the surrounding pixels of the playable area and getting the average of those. We do this till the edge has reached the playable level. INSERT PICTURE HERE.
 
 ## Raycaster
 Raycaster is a component that provides line-based intersection testing with a [Raycaster](https://en.wikipedia.org/wiki/Ray_casting).
