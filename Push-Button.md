@@ -25,7 +25,7 @@ Below we define a button with all possible settings, all of these are optional. 
 ```js
 <a-entity button="button_channel: channel_1; 
     event_start: button_1_pressed; 
-    event_stop button_1_released; 
+    event_stop: button_1_released; 
     button_color: #FF0000; 
     base_color: #0000FF;">
 </a-entity>
