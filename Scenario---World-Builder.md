@@ -51,6 +51,8 @@ After adding objects we wanted to make it possible to remove objects with left-h
 
 ![Deleting objects](https://user-images.githubusercontent.com/43300849/141309282-fa0c88b8-c06f-4da9-87de-7bf01019849d.gif)
 
+## Change Color
+
 # Known bugs and limitations
 - There is a bug that you can add an object underground in some places.
 - Sometimes the controllers get switched up. The right controller than also deletes a block before placing one and same goes for the left controller.
