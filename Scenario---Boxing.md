@@ -99,7 +99,7 @@ To get two positions we need coordinates from the hands. This is done using the 
 This block code below is how your rig setup should look like.
 ```
 <a-entity id="rig">
-    <a-entity id="camera" camera look-controls></a-entity>
+    <a-entity id="camera"></a-entity>
     <a-entity id="left_controller" oculus-touch-controls="hand: left"></a-entity>
     <a-entity id="right_controller" oculus-touch-controls="hand: right"></a-entity>
 </a-entity>
