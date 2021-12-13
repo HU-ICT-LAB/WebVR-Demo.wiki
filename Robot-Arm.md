@@ -14,4 +14,5 @@ There are several ways to control the robot, first and foremost with its own con
 UR Script is a programming language for the UR robot series. The language is based on Python so most syntax is quite similar. Most of the UR Script usage is through the built-in functions linked in the [UR Script manual](https://s3-eu-west-1.amazonaws.com/ur-support-site/61791/scriptManual.pdf). All the functions have a small description on what they should do. This is one of the ways to build a script. For more comprehensive tasks and data reading this way of making scripts works, but it will cost alot of time to program it yourself. There are also not a lot of UR Scripts out on the internet since most companies that use the UR robot will use pre-made software. 
 
 ## ROS
-
+The Robot Operating System, or ROS, is free and open source software that defines components, interfaces and tools for building advanced robots.
+Most robots are made up of actuators, sensors and control systems. ROS helps developers to quickly build these components and then easily connect them using ROS tools. ROS will generate messages that can be easily visualized, those files are called BAG files. This makes testing much easier.
