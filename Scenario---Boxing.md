@@ -120,6 +120,8 @@ To better understand what is done we have an array with only the first measured 
 ## Check if opponent is in the trajectory
 **Connected [Issue](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/91).**
 
+Bender has two hitboxes at the moment. They can be seen in the image above where they were transparent but now are invisible. To check if the opponent is in the trajectories path we need now where the hitboxes are and how big they are. To get the right positions we call the positions of the hitboxes and the position of the parent, which is in this case bender. 
+
 To check if the opponent is in the trajectories path we first need to get the positions of the opponent. We do this by obtaining the position of the opponent. Then we want two corners of the opponent. This is done with the positionsOfBox() function where the input is the opponent. To get corner 1 we divide the width, height, and depth by 2 and multiply this by the scale. This number is subtracted from the position. To calculate corner 2 we do the exact same but instead of subtracting we add it to the position.
 
 Now that we know the coordinates of the opponent we can filter the array with coordinates to only have coordinates that are inside of the opponent's coordinates. This is done using the checkIfGonnaHit() function. This function runs through every item in the array, checks if the x, y, and z coordinates are inside the opponent, and returns these items.
