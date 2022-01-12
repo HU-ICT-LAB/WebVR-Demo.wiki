@@ -16,3 +16,12 @@ UR Script is a programming language for the UR robot series. The language is bas
 ## ROS
 The Robot Operating System, or ROS, is free and open source software that defines components, interfaces and tools for building advanced robots.
 Most robots are made up of actuators, sensors and control systems. ROS helps developers to quickly build these components and then easily connect them using ROS tools. ROS will generate messages that can be easily visualized, those files are called BAG files. This makes testing much easier.
+
+In our project we want to link the UR3 Robot to the VR headset. Since we use MQTT for linking external data the to headset, we want to use a format that supports the MQTT terms and preferably a format that we are familiar with. Luckily ROS has a lot of extensions to work with, Python is one the implemented coding languages we can work with. Therefore we will use rospy.
+Rospy is a pure Python client library for ROS, the rospy client API enables Python programmers to quickly interface with ROS. The design of rospy is based around the implementation speed by the programmer. This way algorithms can be quickly prototyped and tested within ROS. It is an ideal library for non-critical path code, such as configuration and initialization code. 
+In order to make your ROS work with python you need to initialize two parts.
+
+1.	Configure the PYTHONPATH, this is needed to make use of Python. If you use other ROS Packages in the code, you need to dynamically load their libraries into your path, this way you can import the packages.
+
+2.	Initializing your ROS Node, a node is a process that performs computation. Nodes are combined together into a graph and communicate with one another. These nodes are meant to operate at a fine-grained scale, a robot control system will usually consist of many nodes. You can call a node a script of computation.
+
