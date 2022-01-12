@@ -52,6 +52,7 @@ After adding objects we wanted to make it possible to remove objects with left-h
 ![Deleting objects](https://user-images.githubusercontent.com/43300849/141309282-fa0c88b8-c06f-4da9-87de-7bf01019849d.gif)
 
 ## Change Color
+To make the game even more fun for players we decided to add a function to change the color of blocks so they can have more space to be creative. To make this function we used a collection of colors to and we cycle through it to change the color of blocks.
 
 # Known bugs and limitations
 - There is a bug that you can add an object underground in some places.
