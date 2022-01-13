@@ -25,3 +25,26 @@ In order to make your ROS work with python you need to initialize two parts.
 
 2.	Initializing your ROS Node, a node is a process that performs computation. Nodes are combined together into a graph and communicate with one another. These nodes are meant to operate at a fine-grained scale, a robot control system will usually consist of many nodes. You can call a node a script of computation.
 
+# Current implementation
+
+Currently we use the socket connection provided by the robot arm. Using a python file we can send URScript commands to the robot arm, which will be executed when it receives those. The python file in question is: ```/tardis-world/scripts/communication.py```. This script connects with the mqtt broker and waits for a command. When it receives a command it checks if it knows a compatable action and executes if one is found. The current actions implemented are:<br>
+- move_up
+- move_down
+- move_forward
+- move_backward
+- move_left
+- move_right
+- move_open
+- move_close
+
+All movement is done with increments of 5 centimeters, except for the gripper, the gripper fully opens or fully closes.
+Because the gripper is not supported by URScript over sockets by default we need to send some more data. We need to send the URScript code for controlling the gripper as well, this data is present in: ```/tardis-world/scripts/Gripper.script```. We send this entire file and attach the comment if we want to open or close the gripper at the end.
+
+```
+ s.send((" movej(pose_trans(get_forward_kin(), p[0, 0, -0.05, 0, 0, 0]), a=1.2, v=1.05, t=0, r=0)"+"\n").encode("utf8"))
+```
+Above is an example of how we send the move_up command. movej moves the robot arm to a certain location in the tool-space. As we just want to change the current location we first request that using:```get_forward_kin()```, we can then apply our position change on that ```p[0, 0, -0.05, 0, 0, 0]``` (x position, z position, y position, x rotation, z rotation, y rotation) using the ```pose_trans()``` function. We substitute these into movej, and set some speed and acceleration parameters (a=acceleration, v=velocity). We the encode the message and send it over the socket using socket.send().
+
+Once the robot has recieved our URScript code it will run and execute it.
+
+
