@@ -54,8 +54,13 @@ After adding objects we wanted to make it possible to remove objects with left-h
 ## Change Color
 To make the game even more fun for players we decided to add a function to change the color of blocks so they can have more space to be creative. To make this function we used a collection of colors to and we cycle through it to change the color of blocks.
 
+## Random textures
+![Random textures](https://user-images.githubusercontent.com/60732920/149528311-8a9cf61c-27e8-48ae-920d-558e2ac69b2d.png)
+
+## Trees
+
 # Known bugs and limitations
-- There is a bug that you can add an object underground in some places.
-- Sometimes the controllers get switched up. The right controller than also deletes a block before placing one and same goes for the left controller.
-- The terrain is not smooth towards the middle. [Smooth playing area of random terrain](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/59)
-- The terrain is a random color.
+- There is a bug that you can add an object underground in some places. (Fixed)
+- Sometimes the controllers get switched up. The right controller than also deletes a block before placing one and same goes for the left controller. (Fixed?)
+- The terrain is not smooth towards the middle. [Smooth playing area of random terrain](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/59) (Kinda fixed)
+- The terrain is a random color. 
