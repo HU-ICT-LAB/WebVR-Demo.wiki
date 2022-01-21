@@ -38,3 +38,18 @@ Here we define a teleporter with an id and target_id using a component
 | teleporter_id  | the id of the teleporter itself                       | 0             |
 | target_id      | the id of the target teleporter                       | 1             |
 
+## How does it work
+
+### The teleportation
+To teleport the pleyer we need to update the location of the camera rig, as we cant change the location of the player themself. We do this by getting the world location of both the teleporter initiating the teleport and the target teleporter. When we have the world positions we can calulate the difference. This difference is then added to the position of the rig, the player is then teleported to the new location. 
+
+### Initating the teleport
+To initiate the teleport we use a button. The teleporter entity has the button_listener component with the channel:teleporter_ + teleporter_id. The button that is part of the teleporter also emits events on this channel. When the teleporter receives the teleporter_pressed event from the button, it starts the teleporting sequence.
+
+### The teleporting sequence
+The sequence first finds the target teleporter by fetching all teleporters and then filtering on teleporter_id == target_id. Once it has found the correct target teleporter, it emits the start_animation event on both the current and target teleporter. After 4500ms it calls the teleport player function wich teleports the player, and initiates the end_animation functions by sending the player_teleported events.
+
+### The animations
+The animations are fairly simple, we have an animation for lowering and raising the blue cylinder, 2 animations to change the transparency and an animation for both growing the cylinder in height and shrinking it in height. 
+
+In the first stage we grow the cylinder in height and lower it. This looks like its coming out of the top of the teleporter, once its down we remove the transparency. When its no longer transparent we can teleport the player. Once the player is teleported we start the animation to make the cylinder transparent and then shrink the cylinder and move it to the top. 
