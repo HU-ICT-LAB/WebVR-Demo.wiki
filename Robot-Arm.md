@@ -1,4 +1,12 @@
-## Introduction
+# Field of View
+* [Introduction](#introduction)
+* [Controlling the arm](#controll)
+> * [URScript](#URScript)
+> * [ROS](#ros)
+* [Remote Connection](#RC)
+
+# Introduction
+<a name="introduction"/>
 In this VR project we wanted to add a robot arm to our game. This will give the project a link from the virtual world to the real world with real hardware, which grants a more exciting experience for the upcoming students that want to study IT on the Hogeschool Utrecht. Our project is evolved around giving new students an introduction to each major of the IT study. One of the majors is TI, this involves lots of programming with hardware and sensors, so the robot arm would be a perfect fit and representation for TI. 
 
 The robot arm that will be used is the UR3. UR stands for Universal_robots, it is a Danish manufacturer of smaller flexible industrial collaborative robot arms. UR has a series of different robots going from UR3 to UR10, where the UR3 is the smallest robot arm:
@@ -7,27 +15,38 @@ The robot arm that will be used is the UR3. UR stands for Universal_robots, it i
 
 The robot arm is made out of 7 different parts, to start of with the base(1), this is attached to the object where the robot stands on. The shoulder(2) can rotate the entire arm 360 degrees. The upper arm(3) that is attached to the shoulder, this part rotates on a different axis than the shoulder, it can also rotate 360 degrees, but mostly will find collision with the object the arm is standing on when it tries to rotate 360 degrees. The next part is the forearm(4), this rotates on the same axis as the upper arm, which reconstructs an elbow together with the upper arm. The other 3 are wrists(5-7), these are made for precision and perfect accuracy. The robot itself can hold up to 3kg, weighs 11kg and has a reach of 50cm.
 
-## Using the robot
-There are several ways to control the robot, first and foremost with its own control panel. The arm gets delivered with a control panel, this panel makes it able to manually control it, or to run a script on the robot. It's a device that directs the sensors and servo's inside the robot and can communicate with external software. Running scripts will be managed by the control panel. Those scripts have to be send via internet, the robot has an ip adres to send commands and scripts to from external software. A simple script made specificly for the UR robot is UR Script, a selfmade programming language to control the arm. Another way to control the arm is through ROS, the Robot Operating System. It is an operating system that supports all kinds of robots and offers a lot of possibilities. 
+# Controlling the arm <a name="controll"/>
 
-## UR Script
-UR Script is a programming language for the UR robot series. The language is based on Python so most syntax is quite similar. Most of the UR Script usage is through the built-in functions linked in the [UR Script manual](https://s3-eu-west-1.amazonaws.com/ur-support-site/61791/scriptManual.pdf). All the functions have a small description on what they should do. This is one of the ways to build a script. For more comprehensive tasks and data reading this way of making scripts works, but it will cost alot of time to program it yourself. There are also not a lot of UR Scripts out on the internet since most companies that use the UR robot will use pre-made software. 
+There are several ways to control the robot, first and foremost with its own control panel. The arm gets delivered with a control panel, this panel makes it able to manually control it, or to run a script on the robot. It's a device that directs the sensors and servo's inside the robot and can communicate with external software. Running scripts will be managed by the control panel. Those scripts have to be send via internet, the robot has an ip adres to send commands and scripts to from external software. A simple language made specificly for the UR robot is URScript, a selfmade programming language to control the arm. Another way to control the arm is through ROS, the Robot Operating System. It is an operating system that supports all kinds of robots and offers a lot of possibilities. 
 
-## ROS
-The Robot Operating System, or ROS, is free and open source software that defines components, interfaces and tools for building advanced robots.
-Most robots are made up of actuators, sensors and control systems. ROS helps developers to quickly build these components and then easily connect them using ROS tools. ROS will generate messages that can be easily visualized, those files are called BAG files. This makes testing much easier.
+## UR Script <a name="URScript"/>
 
-In our project we want to link the UR3 Robot to the VR headset. Since we use MQTT for linking external data the to headset, we want to use a format that supports the MQTT terms and preferably a format that we are familiar with. Luckily ROS has a lot of extensions to work with, Python is one the implemented coding languages we can work with. Therefore we will use rospy.
-Rospy is a pure Python client library for ROS, the rospy client API enables Python programmers to quickly interface with ROS. The design of rospy is based around the implementation speed by the programmer. This way algorithms can be quickly prototyped and tested within ROS. It is an ideal library for non-critical path code, such as configuration and initialization code. 
-In order to make your ROS work with python you need to initialize two parts.
 
-1.	Configure the PYTHONPATH, this is needed to make use of Python. If you use other ROS Packages in the code, you need to dynamically load their libraries into your path, this way you can import the packages.
+### What is URScript
+UR Script is a programming language for the UR robot series. The language is based on Python so most syntax is quite similar. Most of the UR Script usage is through the built-in functions linked in the [UR Script manual](https://s3-eu-west-1.amazonaws.com/ur-support-site/61791/scriptManual.pdf). All the functions have a small description on what they should do.
 
-2.	Initializing your ROS Node, a node is a process that performs computation. Nodes are combined together into a graph and communicate with one another. These nodes are meant to operate at a fine-grained scale, a robot control system will usually consist of many nodes. You can call a node a script of computation.
+### How do we use it?
+There are multiple ways to use URScript on the robot, you can write a program on a pc and load it on the robot using an USB stick. You can write a program using URScript on the robot itself or you use the build in interpreter. We make use of the robots interpreter. The robot hosts a socket connection on port 30002. You can send strings to this socket that the robot will try to execute. You can in fact send entire programs using this method. We connect to the socket and controll the robot using a python script.<br><br>
+To controll the robot we take the following steps:<br>
+1. connect to its socket<br>
+2. Create URScript code to execute the desired command<br>
+3. Send the command using the socket connection<br>
+<br>
 
-# Current implementation
+If we want to read data from the robot arm it becomes a bit more complicated. To do it we must follow the following steps:<br>
+1. Host a socket on the laptop<br>
+2. connect with the socket of the robot arm<br>
+3. Write URScript code that connects with the socket on the laptop, gets the data we want, puts it in a string and sends the string<br>
+4. Start a thread that waits for the data from the robot<br>
+5. Send the URScript program to the robot<br>
+6. receive the data from the robot<br>
+7. Close the connection the robot made with the computer.<br>
+<br>
 
-Currently we use the socket connection provided by the robot arm. Using a python file we can send URScript commands to the robot arm, which will be executed when it receives those. The python file in question is: ```/tardis-world/scripts/communication.py```. This script connects with the mqtt broker and waits for a command. When it receives a command it checks if it knows a compatable action and executes if one is found. The current actions implemented are:<br>
+An important thing to know is that the robot can not run two programs at the same time. Sending a command to the robot while it is still executing the last on will cancel the last command. It will also interrupt any program running locally on the robot.
+
+### What commands have we implemented
+Currently we support 8 commands supported in python using URScript:
 - move_up
 - move_down
 - move_forward
@@ -35,16 +54,71 @@ Currently we use the socket connection provided by the robot arm. Using a python
 - move_left
 - move_right
 - move_open
-- move_close
+- move_close<br>
+These commands are fairly simple and when you execute a command it will run only once and another command wont be accepted untill the robot is done moving.<br>
 
 All movement is done with increments of 5 centimeters, except for the gripper, the gripper fully opens or fully closes.
-Because the gripper is not supported by URScript over sockets by default we need to send some more data. We need to send the URScript code for controlling the gripper as well, this data is present in: ```/tardis-world/scripts/Gripper.script```. We send this entire file and attach the comment if we want to open or close the gripper at the end.
+Because the gripper is not supported by URScript over sockets by default we need to send some more data. We need to send the URScript code for controlling the gripper as well, this data is present in: ```/tardis-world/scripts/Gripper.script```. We send this entire file and the rest of the program to control the gripper at the end.
+<br>
+Next to controlling the robot, these commands also return some data. Every time we move the robot, the robot arm also tells use what the target angles are for the joints to reach the desired position. When we open or close the gripper, the robot continuously sends data about how open or close the gripper is in real time. 
 
+See below for an example of moving the robot up.
 ```
- s.send((" movej(pose_trans(get_forward_kin(), p[0, 0, -0.05, 0, 0, 0]), a=1.2, v=1.05, t=0, r=0)"+"\n").encode("utf8"))
+def getPos():
+    while True:
+        if socket_open("192.168.1.128", 8080, "socket_2") == True:
+            textmsg("Connection successful?")
+            movej(pose_trans(get_forward_kin(), p[0, 0, -0.05, 0, 0, 0]), a=1.2, v=1.05, t=0, r=0)
+            socket_send_string(to_str(get_target_joint_positions()), "socket_2")
+	    break
+        else:
+             textmsg("Connection unsuccessful")
+        end
+    end
+end
 ```
-Above is an example of how we send the move_up command. movej moves the robot arm to a certain location in the tool-space. As we just want to change the current location we first request that using:```get_forward_kin()```, we can then apply our position change on that ```p[0, 0, -0.05, 0, 0, 0]``` (x position, z position, y position, x rotation, z rotation, y rotation) using the ```pose_trans()``` function. We substitute these into movej, and set some speed and acceleration parameters (a=acceleration, v=velocity). We the encode the message and send it over the socket using socket.send().
+<br>
+In the code above we define a small program getPos(). This program moves the tool in tool space. Tool space is the area in which the tool moves, its important to know that the tool space rotates with the tool, so x in tool space might not always be the same as x in the real world, and the direction of x will change when you rotate the tool.<br><br>
 
-Once the robot has recieved our URScript code it will run and execute it.
+Lets break down the code:<br>
+```socket_open()``` tries to connenct to the socket on the pc. While it is not connecting it shows that in the log of the robot using ```textmsg()```. Once it has been connected it executes the move command (movej). There are some interesting parameters in the movej function, lets look at those:
 
+- ```get_forward_kin()``` This function gets the current position of the tool in tool space.<br>
+- ```p[0, 0, -0.05, 0, 0, 0]``` This list indicates the desired change of the robot. the ```p``` indicates that the values in the list are coordinates and not joint angles. The list consists of the following values```[pos x, pos y, pos z, rot x, rot y, rot z] ```. As you can see the z axis is currently the veritcal axis, this is because of the current rotation of the tool. <br>
+- ```pose_trans()``` transposes one positions on top of another. We combine this with ```get_forward_kin()``` and the desired change to get a new position in tool space.<br>
+- ```v``` The v stands for velocity, this indicates how fast the robot should move to the given target.<br>
+- ```a``` the a stands for acceleration, this indicates how fast the robot should accelarate to the velocity.<br> 
+<br>
+
+After we start the movement command we send the target joint angles over the socket connection. We get the angles using ``` get_target_joint_positions()```, we then turn the result into a string using ```to_string()``` and send it over ```"socket_2"``` using ```socket_send_string()```.
+
+This piece of code and the rest of our code to controll the robot arm can be found in [communication.py](https://github.com/HU-ICT-LAB/WebVR-Demo/blob/Tardis-World/tardis-world/scripts/communication.py) ```/tardis-world/scripts/communication.py```.
+
+## ROS <a name="ros"/>
+
+Another way to controll the robot arm is using ROS. The Robot Operating System, or ROS, is free and open source software that defines components, interfaces and tools for building advanced robots. Most robots are made up of actuators, sensors and control systems. ROS helps developers to quickly build these components and then easily connect them using ROS tools. ROS will generate messages that can be easily visualized, those files are called BAG files. This makes testing much easier.
+
+In our project we want to link the UR3 Robot to the VR headset. Since we use MQTT for linking external data the to headset, we want to use a format that supports the MQTT terms and preferably a format that we are familiar with. Luckily ROS has a lot of extensions to work with, Python is one the implemented coding languages we can work with. Therefore we will use rospy **link to rospy**.
+Rospy is a pure Python client library for ROS, the rospy client API enables Python programmers to quickly interface with ROS. The design of rospy is based around the implementation speed by the programmer. This way algorithms can be quickly prototyped and tested within ROS. It is an ideal library for non-critical path code, such as configuration and initialization code. 
+In order to make your ROS work with python you need to initialize two parts.
+
+1.	Configure the PYTHONPATH, this is needed to make use of Python. If you use other ROS Packages in the code, you need to dynamically load their libraries into your path, this way you can import the packages.
+
+2.	Initializing your ROS Node, a node is a process that performs computation. Nodes are combined together into a graph and communicate with one another. These nodes are meant to operate at a fine-grained scale, a robot control system will usually consist of many nodes. You can call a node a script of computation.
+
+**add how to get it to work/what we are stuck on, we need to explain this further**
+
+# Remote Connection <a name="RC"/>
+
+To be able to remotely controll the robot we added an mqtt connection to the python code. This code waits for messages on the ```"hbo_ict_robot_arm_controll"``` topic. The mqtt broker we use is ```broker.emqx.io```. This is a public mqtt broker that supports web sockets and tcp sockets over both unsecure and secure connections. We use the port: ```1883``` for a non secure tcp connection. <br><br>
+
+The script then executes the command given in the received message if the command is known. To achieve this we create a second python thread, to be able to handle the receiving of commands and using them in parallel. The commands have the following structure:
+```
+{
+    command: "move_up"
+}
+```
+Once a message has been received, the command is extracted and we check if a command is already being executed using a mutex. If the mutex is free we send the command to the movement queue.<br>
+The second thread waits for an item to be added to the movement queue and once that happens it executes the corresponding function to let the robot move in the desired way. 
+ 
 
