@@ -4,6 +4,9 @@ To move the player from one location in the world to another we created teleport
 
 To be able to use the teleporter we require the Button component/entity. 
 
+<img src="https://cdn.discordapp.com/attachments/892410436081831986/934077229045006336/portal_closed.png" alt="drawing" width="450"></img>
+<img src="https://cdn.discordapp.com/attachments/892410436081831986/934077329053982750/portal_open.png" alt="drawing" width="465"></img>
+
 ## usage
 
 ```js
