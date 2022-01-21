@@ -34,3 +34,6 @@ To calculate where the arrow needs to point we need 2 locations. The first one i
 
 ### The hiding of the compass
 To hide and show the compass we added 2 event listeners. One listens to the gripdown event and the other listens to gripup. When gripdown is detected we set the transparency of the arrow to 1 as we want it visible. When gripup is detected we set the transparency to 0 to hide the arrow.  
+
+### The positioning
+To set the location of the compass we get the local position of the right hand controller, and apply the same position to the compass container. We did not make the compass a sub entity of the controller, as that would create problems with the rotation.
