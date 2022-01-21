@@ -1,7 +1,7 @@
 # Compass
 
 To find your way in the tardis-world we have added a compass. This compass will appear if you press down the gripper button on the right hand controller. The arrow will then point towards the teleporter at the center of the world.
-
+![compass](https://cdn.discordapp.com/attachments/892410436081831986/934063978420793404/compass_image3.jpg)
 ## How do you use it?
 
 Adding the compass to your game and using it is fairly easy. You just need to add the following line of code in your Camera Rig:
