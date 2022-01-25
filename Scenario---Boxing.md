@@ -170,6 +170,10 @@ The python file consists of 5 functions and a client connector which connects it
 
 ## Highscores
 <a name="highscores"/>
+The highscores are received with MQTT at the part where the entire game is powered up and when the game event is ended (to update if someone got a highscore)
+
+## Databoard
+<a name="highscores"/>
 *puts text here*
 
 # Bugs
