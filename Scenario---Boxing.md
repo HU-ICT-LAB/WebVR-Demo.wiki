@@ -58,17 +58,22 @@ Run the main file aka **index.html**, in the html ide, Chrome or Firefox (preabl
 
 **Connected Issues:** [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25) & [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14)
  
-**Connected Sources:** [Learn A-frame](https://www.youtube.com/playlist?list=PL8MkBHej75fJD-HveDzm4xKrciC5VfYuV), [Controllers](https://aframe.io/docs/1.2.0/introduction/interactions-and-controllers.html),  [scorecounter](https://stackoverflow.com/questions/48216250/implementing-a-score-counter-in-a-frame) & [Timer](https://stackoverflow.com/questions/26271084/javascript-display-incrementing-number-every-second)
-
-
-
+**Connected Sources:** [Learn A-frame](https://www.youtube.com/playlist?list=PL8MkBHej75fJD-HveDzm4xKrciC5VfYuV), [Controllers](https://aframe.io/docs/1.2.0/introduction/interactions-and-controllers.html),   & 
 
 ## Scoreboard
-The scoreboard consists of block- and text entities. There are 3 parts:
+The scoreboard consists of block- and text entities. There are 5 parts:
+
+### Username
+The username (left-up) is the name given to the player when he or she starts the event. Whenever the players gets a highscore, this is the name of the player given on the board.
 
 ### Leaderboard
-The leaderboard is where the top 10 scores are. These are added with [MQTT](#mqtt)
+The leaderboard (left-down) is where the top 10 scores are. These are added with [MQTT](#highscores). Whenever your game is ended and your score is high enough, the score will be put on the highscoreboard.
 
+### Timer ([Source](https://stackoverflow.com/questions/26271084/javascript-display-incrementing-number-every-second))
+The timer will show the player when the warming up time starts and when the player can start hitting the robot.
+
+### Score Counter ([Source](https://stackoverflow.com/questions/48216250/implementing-a-score-counter-in-a-frame))
+The score counter (middle-down) is score that gets added with +1 after the player hits the robot.
 
 ## Sky
 <a name="sky"/>
