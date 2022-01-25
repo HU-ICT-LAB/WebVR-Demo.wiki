@@ -60,7 +60,7 @@ We wanted to give every block an unique texture. We do this by generating a blac
 ![Random textures](https://user-images.githubusercontent.com/60732920/149528311-8a9cf61c-27e8-48ae-920d-558e2ac69b2d.png)
 
 ## Trees
-
+The trees that can be seen in the game are used to mask the steep hills and they ofcourse make the game look a lot nicer. We used an random algorithm to place the trees and excluded the buildable area from this. This way the player will not be bothered by the trees while playing.<br>
 ![Trees in game](https://user-images.githubusercontent.com/60732920/149528970-e66c857e-eb19-4c8d-af9a-f540e5358266.png)
 
 # Known bugs and limitations
