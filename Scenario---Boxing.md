@@ -12,7 +12,9 @@ _We, Ruben and Charlie, are Artificial Intelligence Students on the Utrecht Univ
 > * [Arena](#arena)
 > * [Floor](#floor)
 * [Hitting and Moving](#hit)
-* [Algoritm](#algoritm)
+* [Dodge Algoritm](#algoritm)
+* [Databoard](#databoard)
+* [Database](#database)
 * [Extern Files](#externfiles)
 * [Bugs](#bugs)
 * [Version History](#versionshistory)
@@ -128,6 +130,13 @@ Now that we know the coordinates of the opponent, we can filter the array with c
 
 Now that we know how to check if the opponent will be hit, it needs to dodge the hit. To calculate this we first need to know what way the opponent needs to be moved towards. To do this we use the array of hits (which was returned from the checkIfGonnaHit() function) and calculate which way the punch is going. Now that we know the direction we also know if the opponent needs to move left/right or backward. Then we calculate the distance between the first element of the hit array and the edge of the opponent so we know how far the opponent needs to move to dodge the punch. After we calculate that, we move the opponent.
 
+# Databoard
+<a name="databoard"/>
+test test
+
+# Database
+<a name="database"/>
+test test\
 # Extern Files
 **Connected Issues:** [Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49) & [Scoring System](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
 
