@@ -70,10 +70,13 @@ The username (left-up) is the name given to the player when he or she starts the
 The leaderboard (left-down) is where the top 10 scores are. These are added with [MQTT](#highscores). Whenever your game is ended and your score is high enough, the score will be put on the highscoreboard.
 
 ### Timer ([Source](https://stackoverflow.com/questions/26271084/javascript-display-incrementing-number-every-second))
-The timer will show the player when the warming up time starts and when the player can start hitting the robot.
+The timer (middle-up) will show the player when the warming up time starts and when the player can start hitting the robot.
 
 ### Score Counter ([Source](https://stackoverflow.com/questions/48216250/implementing-a-score-counter-in-a-frame))
 The score counter (middle-down) is score that gets added with +1 after the player hits the robot.
+
+### Databoard
+The databoard (right-down) is the board where the after game movements are shown. The current data showing is: moving time, current position of controllers, calories burned, controller move length and all games controller move length.
 
 ## Sky
 <a name="sky"/>
