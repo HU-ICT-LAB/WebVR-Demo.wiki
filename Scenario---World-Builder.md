@@ -55,9 +55,12 @@ After adding objects we wanted to make it possible to remove objects with left-h
 To make the game even more fun for players we decided to add a function to change the color of blocks so they can have more space to be creative. To make this function we used a collection of colors to and we cycle through it to change the color of blocks.
 
 ## Random textures
+**Connected issues:** [TODO]()<br>
+We wanted to give every block an unique texture. We do this by generating a black and white map using the perlin noise algorithm described earlier. The whiter a part of the texture is, the more the color is going to show on that part. We do this every time the page is loaded so one color will almost never have the same texture as another color and will almost never have the same texture as last time. We safe these textures as [HTML canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API) elements which are easily turnt into [A-frame textures (or material)](https://aframe.io/docs/1.2.0/components/material.html).
 ![Random textures](https://user-images.githubusercontent.com/60732920/149528311-8a9cf61c-27e8-48ae-920d-558e2ac69b2d.png)
 
 ## Trees
+
 ![Trees in game](https://user-images.githubusercontent.com/60732920/149528970-e66c857e-eb19-4c8d-af9a-f540e5358266.png)
 
 # Known bugs and limitations
