@@ -13,17 +13,19 @@ _We, Ruben and Charlie, are Artificial Intelligence Students on the Utrecht Univ
 > * [Floor](#floor)
 * [Hitting and Moving](#hit)
 * [Dodge Algoritm](#algoritm)
-* [Databoard](#databoard)
-* [Database](#database)
-* [Extern Files](#externfiles)
+* [MQTT Communication](#mqtt)
+> * [Leaderboard](#leaderboard)
+> * [Databoard](#databoard)
+> * [Database](#database)
 * [Bugs](#bugs)
 * [Version History](#versionshistory)
 
 # Description
 <a name="description"/>
 
-In the Boxing Minigame you can fight an AI-bot which predicts your movements. The AI-bot won't fight back, but you can calculate how much punches you can hit within a minute. Eventually you get a score and your highscore will be presented in a Scoreboard. This scoreboard is updated everytime someone is in the top 10.
+In the Boxing Minigame you can fight an AI-bot which predicts your movements. The AI-bot won't fight back, but you can calculate how much punches you can hit within a minute. The bot can dodge your movement, so use unpredictable punches. Eventually you get a score and your highscore will be presented in a Scoreboard. This scoreboard is updated on the highscoreboard everytime someone is in the top 10 with their animal Username. You also get extra information on the Databoard.
 
+~Update
 ![Sketch boxing vs AI](https://cdn.discordapp.com/attachments/892410478570139710/907984855978110976/unknown.png)
 
 # AI-Representation
@@ -44,20 +46,29 @@ Let the highscorepublisher.py run in the background
    cd WebVR-Demo\scripts
    python highscorepublisher.py
 ```
-Run the main file aka index.html, in the html ide or chrome. This main file can be found in the scripts folder
+Let the databoardupdater.py run in the background
+```sh
+   cd WebVR-Demo\scripts
+   python databoardupdater.py
+```
+Run the main file aka **index.html**, in the html ide, Chrome or Firefox (preable).
 
 # Environment
-<a name="scoreboard"/>
+<a name="enviroment"/>
 
 **Connected Issues:** [A-frame Basics ](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/25) & [Javascripts basics](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/14)
  
 **Connected Sources:** [Learn A-frame](https://www.youtube.com/playlist?list=PL8MkBHej75fJD-HveDzm4xKrciC5VfYuV), [Controllers](https://aframe.io/docs/1.2.0/introduction/interactions-and-controllers.html),  [scorecounter](https://stackoverflow.com/questions/48216250/implementing-a-score-counter-in-a-frame) & [Timer](https://stackoverflow.com/questions/26271084/javascript-display-incrementing-number-every-second)
 
+
+
+
 ## Scoreboard
-The scoreboard consists of 9 invidualy objects. 5 of them are blocks/boxes, which represents the construction itself, 1 is a unimportant decorative Circle, and the other 3 are text entities: score, timer, highscores. 
-* The **score** has no function within itself, but can be called up during a use of a hit component to increase its value with 1 (for each hit). 
-* The **timer** does has a function within itself. This function, timerdown, runs always and decreases it's value every second by 1, until it reaches zero. Then it wil call the score to put its value within the highscoreboard
-* The **highscores** also has function within. This function, sethighscore, will be called once after the object has been placed in the world (automatically of course). This function/script will subcribe on a topic to receive every message with that topic within, in the code this topic is: "hbo_ict_vr_game_score" and will publish a empty ({0}) message on the topic: 'request_scoretopic'. Now this function will continue only when it has a message received from his subscribed topic: "hbo_ict_vr_game_score". If another (python) file, called highscorepublisher.py, is ran during this time, the file will simply receive the published empty message and send/publish a leaderboard string message on the "hbo_ict_vr_game_score" topic (more information on the [Extern Files(#externfiles) section), which our sethighscore function receives and uses to update the highscoretext value.
+The scoreboard consists of block- and text entities. There are 3 parts:
+
+### Leaderboard
+The leaderboard is where the top 10 scores are. These are added with [MQTT](#mqtt)
+
 
 ## Sky
 <a name="sky"/>
@@ -130,24 +141,17 @@ Now that we know the coordinates of the opponent, we can filter the array with c
 
 Now that we know how to check if the opponent will be hit, it needs to dodge the hit. To calculate this we first need to know what way the opponent needs to be moved towards. To do this we use the array of hits (which was returned from the checkIfGonnaHit() function) and calculate which way the punch is going. Now that we know the direction we also know if the opponent needs to move left/right or backward. Then we calculate the distance between the first element of the hit array and the edge of the opponent so we know how far the opponent needs to move to dodge the punch. After we calculate that, we move the opponent.
 
-# Databoard
-<a name="databoard"/>
-test test
-
-# Database
-<a name="database"/>
-test test\
-# Extern Files
+# MQTT communication
 **Connected Issues:** [Mqtt Client](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/49) & [Scoring System](https://github.com/HU-ICT-LAB/WebVR-Demo/issues/47)
 
 **Connected Sources:** [Mqtt client tutorial](http://www.steves-internet-guide.com/publishing-messages-mqtt-client/) & [broker official site](https://www.emqx.com/en)
 
-<a name="externfiles"/>
+<a name="mqtt"/>
 
 Javascript & Html have difficulties with reading other files so we use a python file for this, called Highscorepublisher.py .
 Python can open/read/write txt files. To read a big dictionary of values (in this case a entire leaderboard), it's not very efficient to read multiple lines of dictionary. Instead we use a JSON string which we can convert later to a dictionary. 
 
-To communicate the python file with javascript files and vicaversa, we use a mqtt client called Paho. To send messages to each other you need a broker and topics. A broker is a server with a IP and a port, which can be changed depending on the security level, where you can send your message temporarly to. They are a lot of free open source servers which you can use, I use broker.emqx.io . To send a message there are 2 parties, one receiver and one sender. The receiver, aka the subscriber, subscribes to a topic (with a while loop) and receives every message that is send. The sender, aka the publisher, publishes a message on a topic. If the python file is a publisher and the javascript file a subscriber, then they can communicate with each other. To make sure that our javascript file receives only the message when needed, we also need to have a request topic. The python file subscribes to the request topic and the javascripts publishes request messages. In the python code, it will on send the leaderboard message when the request topic message has been received, this will be further explained in the next paragraph.
+To communicate the python file with javascript files and vicaversa, we use a mqtt client called Paho. To send messages to each other you need a broker and topics. A broker is a server with a IP and a port, which can be changed depending on the security level, where you can send your message temporarly to. They are a lot of free open source servers which you can use, I use broker.emqx.io . To send a message there are 2 parties, one receiver and one sender. The receiver, aka the subscriber, subscribes to a topic (with a while loop) and receives every message that is send. The sender, aka the publisher, publishes a message on a topic. If the python file is a publisher and the javascript file a subscriber, then they can communicate with each other. To make sure that our javascript file receives only the message when needed, we also need to have a request topic. The python file subscribes to the request topic and the javascripts publishes request messages. In the python code for example, it will send the leaderboard message when the request topic message has been received, this will be further explained in the next paragraph.
 
 The python file consists of 5 functions and a client connector which connects it to the broker and its port.
 * on_publish: prints a check value if the data has been published
@@ -156,12 +160,13 @@ The python file consists of 5 functions and a client connector which connects it
 * getleaderboard: reads the leaderboard txt and returns it
 * on_message: determines which functions needs to be ran on the topic of the message
 
+## Highscores
+<a name="highscores"/>
+*puts text here*
+
 # Bugs
 <a name="bugs"/>
-
 - The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
-- The updatescore on the leaderboard with VR doesn't work and stops at 1 second.
-- The dodge movement when testing moved forward and right instead of only right.
 
 # Limitations
 <a name="Limitations"/>
