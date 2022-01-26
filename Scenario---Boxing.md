@@ -157,34 +157,33 @@ Now that we know how to check if the opponent will be hit, it needs to dodge the
 <a name="mqtt"/>
 
 Javascript & Html have difficulties with reading other files so we use a python file for this, called Highscorepublisher.py .
-Python can open/read/write txt files. To read a big dictionary of values (in this case a entire leaderboard), it's not very efficient to read multiple lines of dictionary. Instead we use a JSON string which we can convert later to a dictionary. 
+Python can open/read/write txt files. It's not very efficient to send the leaderboard as a dictionary, instead we use a JSON string which we can convert later back to a dictionary or list. 
 
-To communicate the python file with javascript files and vicaversa, we use a mqtt client called Paho. To send messages to each other you need a broker and topics. A broker is a server with a IP and a port, which can be changed depending on the security level, where you can send your message temporarly to. They are a lot of free open source servers which you can use, I use broker.emqx.io . To send a message there are 2 parties, one receiver and one sender. The receiver, aka the subscriber, subscribes to a topic (with a while loop) and receives every message that is send. The sender, aka the publisher, publishes a message on a topic. If the python file is a publisher and the javascript file a subscriber, then they can communicate with each other. To make sure that our javascript file receives only the message when needed, we also need to have a request topic. The python file subscribes to the request topic and the javascripts publishes request messages. In the python code for example, it will send the leaderboard message when the request topic message has been received, this will be further explained in the next paragraph.
+To communicate the python file with javascript files and vicaversa, we use a mqtt client called Paho. To send messages to each other you need a broker and topics. A **broker** is a server with a IP and a port, which can be changed depending on the security level, where you can send your message temporarly to. They are a lot of free open source servers which you can use, we use **broker.emqx.io**. To send a message there are 2 parties, one **receiver** and one **sender**. The receiver, aka the **subscriber**, subscribes to a topic (with a while loop) and receives every message that is send. The sender, aka the **publisher**, publishes a message on a topic. If the python file is a publisher and the javascript file a subscriber, then they can communicate with each other. To make sure that our javascript file receives only the message when needed, we also need to have a request topic. The python file subscribes to the request topic and the javascripts publishes its request messages. In the python code for example, it will send the leaderboard message when the request topic message has been received, this will be further explained in the next paragraph.
 
 The python file consists of 5 functions and a client connector which connects it to the broker and its port.
 * on_publish: prints a check value if the data has been published
 * on_connect: if connected to the broker, then subscribe to the topics
 * updateleaderboard: changes the leaderboard txt with the new score input
-* getleaderboard: reads the leaderboard txt and returns it
-* on_message: determines which functions needs to be ran on the topic of the message
+* getleaderboard: reads the leaderboard.txt, turns it into a readable string and returns it
+* on_message: determines which functions needs to be ran depending on the topic of the message
 
 ## Highscores
 <a name="highscores"/>
-The highscores are received with MQTT at the part where the entire game is powered up and when the game event is ended (to update if someone got a highscore)
+The highscoreboard is a board that shows the top 10 scores of all time. The score is settled with the amount of punches hit on bender, after that your current (animal) username will be shown on the leaderboard. The highscores are received with [MQTT](#mqtt) when the entire game is powered up and when the game event is ended & to update if someone got a highscore
 
 ## Databoard
 <a name="highscores"/>
-*puts text here*
+The databoard is a board that shows some statistics of the players movements. During the game event the positions of the controllers are called with [MQTT](#mqtt) every half a second. This will be shown to the databoard. The rest ,like the amount of travel distance of the controllers, will be shown and updated after the game event.
 
 # Bugs
 <a name="bugs"/>
-- The walls of the arena arent uncollidable, which means you can walk through it. Try to make the VR guardian around it.
+- The walls of the arena arent uncollidable, which means you and the robot can walk through it. Try to make the VR guardian around it.
+- The slowest and fastest punch aren't done, cause of lack of time. These will still be shown on databoard as "-"
 
 # Limitations
 <a name="Limitations"/>
-
-- The time between checking the position of the hand is (hardcoded) set to 0.5 seconds but eventually want to make it so you could give it as input of the component.
-
+- The time between checking the position of the hand is (hardcoded) set to approximate 0.5 seconds.
 
 # Versions History
 <a name="versionshistory"/>
