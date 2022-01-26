@@ -167,20 +167,28 @@ To communicate the python file with javascript files and vicaversa, we use a mqt
 The python file consists of 5 functions and a client connector which connects it to the broker and its port.
 * on_publish: prints a check value if the data has been published
 * on_connect: if connected to the broker, then subscribe to the topics
-* updateleaderboard: changes the leaderboard txt with the new score input
-* getleaderboard: reads the leaderboard.txt, turns it into a readable string and returns it
 * on_message: determines which functions needs to be ran depending on the topic of the message
 
 ## Highscores
 
 <a name="highscores"/>
 
-<a name="highscores"/>
-The highscoreboard is a board that shows the top 10 scores of all time. The score is settled with the amount of punches hit on bender, after that your current (animal) username will be shown on the leaderboard. The highscores are received with [MQTT](#mqtt) when the entire game is powered up and when the game event is ended & to update if someone got a highscore
+The highscoreboard is a board that shows the top 10 scores of all time. The score is settled with the amount of punches hit on bender, after that your current (animal) username will be shown on the leaderboard. The highscores are received with MQTT when the entire game is powered up and when the game event is ended & to update if someone got a highscore. This is all done within a python file called highscorepublisher.py. Besides the standard connect function described above it also consists of extra functions:
+* updateleaderboard: changes the leaderboard txt with the new score input
+* getleaderboard: reads the leaderboard.txt, turns it into a readable string and returns it
 
 ## Databoard
 <a name="highscores"/>
-The databoard is a board that shows some statistics of the players movements. During the game event the positions of the controllers are called with [MQTT](#mqtt) every half a second. This will be shown to the databoard. The rest ,like the amount of travel distance of the controllers, will be shown and updated after the game event.
+The databoard is a board that shows some statistics of the players movements. During the game event the positions of the controllers are called with MQTT every half a second. This will be shown to the databoard. The rest, like the amount of travel distance of the controllers, will be shown and updated after the game event.
+
+### Statistics
+The statistics, which are mentioned earlier, are the controller position, the controller travel distance, moving time, calories burned, slowest punch and fastest punch. All these data is calculated within a database and a txt file called lastmovement.txt. The txt file is filled with movement every half a second. This databoard.csv file is filled from this txt file with the python file, databaseinteracter.py. Besides the standard connect function described above it also consists of extra functions:
+* csv_add_move_data: moves data from lastmovement.txt to databoard.csv with the current name and time
+* csv_header: resets and empties the entire database
+* csv_test_data: adds test data to the database to debug
+* txt_updatelastmovement: rewrites the txt file with the current position
+* txt_getlastmovement:get the last position from the txt and send it back with mqtt for the "Current controller position" value
+* csv_getsorted_data: get and calculates simplified data, like total moving time, and send it back with mqtt for the rest of the databoard values
 
 # Bugs
 <a name="bugs"/>
