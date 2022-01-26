@@ -97,6 +97,9 @@ The Floor is a simple carpet texture called up with #floor from the assets, wher
 
 <a name="hit"/>
 
+## Game Event
+You can move freely whenever you want and hit the robot, but this will not increase the score. Hitting and receiving points only happens when the robot is hitable, which is activated when game start. There is a red button on the pillar in the middle of the room. If pressed the game will count to zero and the timer will show a blue number decreasing. This is the warm-up time. After that the timer will show "GO!" and the game will start and the robot is hitable. After the game event after x seconds the timer will say gameover and the points will reset. If the score is high enough it will be added to the [scoreboard](#highscores)
+
 Both the Camera and the VR Controllers are connected with the parent entity, rig. Each controller has a couple of functions within it: aabb-colider, oculus-touch-controls, thumbsticklogging & hit.
 * Oculus-touch-controls makes sure that the controllers are visible in the game
 * Thumbsticklogging logs the thumbsticks when pressed
@@ -169,6 +172,9 @@ The python file consists of 5 functions and a client connector which connects it
 * on_message: determines which functions needs to be ran depending on the topic of the message
 
 ## Highscores
+
+<a name="highscores"/>
+
 <a name="highscores"/>
 The highscoreboard is a board that shows the top 10 scores of all time. The score is settled with the amount of punches hit on bender, after that your current (animal) username will be shown on the leaderboard. The highscores are received with [MQTT](#mqtt) when the entire game is powered up and when the game event is ended & to update if someone got a highscore
 
