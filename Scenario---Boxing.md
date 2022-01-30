@@ -13,10 +13,9 @@ _We, Ruben and Charlie, are Artificial Intelligence Students on the Utrecht Univ
 > * [Floor](#floor)
 * [Hitting and Moving](#hit)
 * [Dodge Algoritm](#algoritm)
-* [MQTT Communication](#mqtt)
+* [MQTT communication](#mqtt)
 > * [Leaderboard](#leaderboard)
 > * [Databoard](#databoard)
-> * [Database](#database)
 * [Bugs](#bugs)
 * [Version History](#versionshistory)
 
