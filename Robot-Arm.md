@@ -131,6 +131,12 @@ In our project the focus was on making the UR3 Robot arm communicate with the VR
 
 The idea was to setup an environment with ROS to control the entire robot with MoveIt data. This way we could have had real-time data with more possibilities for the robot, such as acceleration better data positions/angles and accurate actions. At last we could handle the camera that is on the UR3 Robot arm, for more interesting features in the VR game. When doing research about this software and getting known with ROS we had several problems with installing ROS. These were problems with setting up an actual environment following the guide on the official ROS website, the bash scripts were not working properly on the Ubuntu version that was used to test installing ROS. After trying to reinstall ROS several times, the pathways towards the file in the bash scripts would be wrong. Since sudo apt-get remove ros-* did not work for every file. After investigating these issues it ended up installing correctly, where I could immediately start making an environment with this package: https://github.com/UniversalRobots/Universal_Robots_ROS_Driver , a very well explained tutorial to test the robot arm, but in a virtual way.  At first it I just wanted to test if it worked. Once the test was setup with an environment I ran a test_move.py with the visuals of Rviz:
 
+![](C:\Users\Gebruiker\Downloads\robotros.png)
+
+At first the commands lead to opening the visual 3D models as normal, the model was correct and the joint positions were correct according to the control panel on the UR3 Robot. Once I started the test_move.py file, the 3D model seemed to go weird places where the robot arm would then bug out. When I tried to use the Rviz software manually  with ROS and I would plan movement, the execution would send the robot the other way around, colliding it into the ground. 
+This problem we also faced with the selfmade A-Frame virtual robot arm, it is because the angles from the robot are negative values on certain joints. This causes the robot to go to the designed target position but the other way around. So after starting to find out more about the rospy and the scripts that get send to the visuals, we had little time left to finish this project. This is where we stopped looking for possibilities with ros and started going back to the URScript from the UR3 itself. 
+
+
 
 # Remote Connection <a name="RC"/>
 
