@@ -113,7 +113,9 @@ In order to be able to connect nodes with each other ROS uses a Publish-Subscrib
 
 ![](https://cdn.discordapp.com/attachments/706975225199460443/938141729004073000/Picture2.png)
 
-To make a ros environment you need to be on a Linux operating system such as ubuntu. To install ros there are some steps you want to follow from their own website: http://wiki.ros.org/noetic/Installation/Ubuntu . After the installation you can start by setting up to environment. First off you need to make a catkin_ws folder. This folder is designed for development. With the command ```catkin_make``` inside the src folder it will start to build a development environment. In every terminal you use for executing or reading nodes you need to type ```source devel/setup.bash``` . Catkin has the following dependencies :
+To make a ros environment you need to be on a Linux operating system such as ubuntu. To install ros there are some steps you want to follow from their own website: http://wiki.ros.org/noetic/Installation/Ubuntu . After the installation you can start by setting up to environment. First off you need to make a catkin_ws folder. This folder is designed for development. With the command ```catkin_make``` inside the src folder it will start to build a development environment. In every terminal you use for executing or reading nodes you need to type ```source devel/setup.bash```. Normally you would need to run this command each time you open up a new terminal. In order to avoid this you can go into the bashrc file with ```sudo nano ~/.bashrc```, at the end of this file you can put the ```source ~/catkin_ws/devel/setup.bash``` so each time the script does it for you. 
+
+Catkin has the following dependencies :
 -	CMake
 -	Python
 -	GTest
