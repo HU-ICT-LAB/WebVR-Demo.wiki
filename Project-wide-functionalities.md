@@ -43,7 +43,8 @@ Our MQTT client is based on 2 JavaScript files:
 browserMqtt.js is the library that allows us to create websocket MQTT connections. browserMqtt.js is a [browserified](https://github.com/browserify/browserify#usage) version of the [MQTT](https://github.com/mqttjs/MQTT.js#readme) library that can be used by NODE.js. In mqtt_client.js we initialize our MQTT client and connect to the MQTT broker. This file also defines some functions that add some helpful abilities to the client.
 The client connects with the following MQTT broker: <br><br>
 host: wss://broker.emqx.io<br>
-port: 8084 <br><br>
+port: 8084 <br>
+This is a public broker from [emqx](https://www.emqx.io/) that can be freely used without subscriptions. But they advise to not use it for applications in production.<br><br>
 For the user the following methods are available:<br>
 ```Client.subscribe(<<topic>>)```<br>
 This function allows the user to subscribe to a specified topic wich will notify the broker that the user wants to receive messages send to that topic
