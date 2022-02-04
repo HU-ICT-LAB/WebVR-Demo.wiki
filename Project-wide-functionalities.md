@@ -24,7 +24,7 @@ step 5:
 Enjoy
 
 ## Deployment diagram
-![DeploymentDiagram](https://cdn.discordapp.com/attachments/892410215109132293/908376181810806804/deploment_diagram.drawio.png)
+![DeploymentDiagram](https://cdn.discordapp.com/attachments/892410215109132293/938102325740961872/project_hardware_software_relations.png)
 
 
 ## Camera Rig
